@@ -1,7 +1,7 @@
 var classgoto__functionst =
 [
     [ "function_mapt", "classgoto__functionst.html#a2b1dec2584dd954764ffa0710aaba6d7", null ],
-    [ "goto_functiont", "classgoto__functionst.html#a75fd5a161012d70279ba54f9bac5bda2", null ],
+    [ "goto_functiont", "classgoto__functionst.html#aeefe9d65619ecf977dab612de2366762", null ],
     [ "goto_functionst", "classgoto__functionst.html#a8fec99425877b53997967f29ad191848", null ],
     [ "goto_functionst", "classgoto__functionst.html#ae3cc238b2d72353cc05e1acd5866722a", null ],
     [ "goto_functionst", "classgoto__functionst.html#ae26c913fedeba0d5b388de599f7fd933", null ],
@@ -20,7 +20,9 @@ var classgoto__functionst =
     [ "swap", "classgoto__functionst.html#a20a2e5d0cc3d814171ab5ac2956e91fd", null ],
     [ "unload", "classgoto__functionst.html#a517716ed1ad4b7dc981bb5133caf163d", null ],
     [ "update", "classgoto__functionst.html#ab0e44849e3d2a7afe582edb65c726b7e", null ],
+    [ "update", "classgoto__functionst.html#ad696ab2eb02195f960a69e2c22a64c3f", null ],
     [ "validate", "classgoto__functionst.html#a8a0ae0ea67d46063134e153f900699ff", null ],
+    [ "validate_numbering", "classgoto__functionst.html#a4e9816918b3b68b6456273732b6571ed", null ],
     [ "function_map", "classgoto__functionst.html#a749020112f81660d0cd07a2cb2201cb9", null ],
     [ "unused_location_number", "classgoto__functionst.html#a5780f7ed89da29113a2732f27a543d6d", null ]
 ];

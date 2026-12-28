@@ -8,13 +8,13 @@ var classgoto__check__ct =
     [ "error_labelst", "classgoto__check__ct.html#abbe2c76790bac3bae54a55601d7b2e9e", null ],
     [ "goto_functiont", "classgoto__check__ct.html#a7a99c5bc30d2ec542054b17b3b39a55d", null ],
     [ "guardt", "classgoto__check__ct.html#a225dc1a80a70337760033fc17c1185a2", null ],
-    [ "named_check_statust", "classgoto__check__ct.html#a0559a53f204fa7c9b1432d4b1a95af15", null ],
+    [ "named_check_statust", "classgoto__check__ct.html#a81ec74e4b19f6da8b55cc2855132dcac", null ],
     [ "check_statust", "classgoto__check__ct.html#a4a98afeb77e36684a7d5b2353980e129", [
       [ "ENABLE", "classgoto__check__ct.html#a4a98afeb77e36684a7d5b2353980e129a11f997ce70c0345214ac5eef4548e4de", null ],
       [ "DISABLE", "classgoto__check__ct.html#a4a98afeb77e36684a7d5b2353980e129a2c8076edcbfd0e2b63d54ab5b60342e3", null ],
       [ "CHECKED", "classgoto__check__ct.html#a4a98afeb77e36684a7d5b2353980e129ad17ec9488c909338294111cdb7a947a3", null ]
     ] ],
-    [ "goto_check_ct", "classgoto__check__ct.html#acdb1949ddd21f25997f4ed0539035fb4", null ],
+    [ "goto_check_ct", "classgoto__check__ct.html#a755aff95f832df54e2382321f6a90e2a", null ],
     [ "add_active_named_check_pragmas", "classgoto__check__ct.html#ac26d1d516674e7e693f6bea0c93e48a3", null ],
     [ "add_all_checked_named_check_pragmas", "classgoto__check__ct.html#ab82c7ee9b4b5d275830acdc41322d1c3", null ],
     [ "add_guarded_property", "classgoto__check__ct.html#a8a56c4ab0c9148a405e387ce2f63570d", null ],
@@ -46,7 +46,7 @@ var classgoto__check__ct =
     [ "is_in_bounds_of_some_explicit_allocation", "classgoto__check__ct.html#a40ebc0d15342f3b8b65b68564d3ca0f0", null ],
     [ "match_named_check", "classgoto__check__ct.html#a05a462d9a079d7ad6c891fc25437fe25", null ],
     [ "memory_leak_check", "classgoto__check__ct.html#a3b63d6ead43d0ef4a36a4b91aeea014c", null ],
-    [ "mod_by_zero_check", "classgoto__check__ct.html#af28e28127c4f8cef35d5c0ccc166c31e", null ],
+    [ "mod_by_zero_check", "classgoto__check__ct.html#a1e2c09371bfe4672fa166bb58ae8f81e", null ],
     [ "mod_overflow_check", "classgoto__check__ct.html#a5153795798a890bb04a52b183c1a9847", null ],
     [ "nan_check", "classgoto__check__ct.html#aaa487b46cceaaa5d90e8ebadce69ac54", null ],
     [ "pointer_overflow_check", "classgoto__check__ct.html#a884eaca58562585b1837913ca1b4121b", null ],
@@ -74,14 +74,17 @@ var classgoto__check__ct =
     [ "enable_signed_overflow_check", "classgoto__check__ct.html#a6a37859afca294ac77b2b029e4f010d0", null ],
     [ "enable_simplify", "classgoto__check__ct.html#a39fd923c3089d014d83ef2f82c4fbe7a", null ],
     [ "enable_undefined_shift_check", "classgoto__check__ct.html#aab09079ea82127798bdd40e3bd1aff38", null ],
+    [ "enable_uninitialized_check", "classgoto__check__ct.html#a3f6006fe773a0a12e44559b96b07f4b8", null ],
     [ "enable_unsigned_overflow_check", "classgoto__check__ct.html#adcb8214ad7e64cd79236bdfc6e620515", null ],
     [ "error_labels", "classgoto__check__ct.html#ae1421438a498acb2b11e0ae41f01027a", null ],
     [ "identity", "classgoto__check__ct.html#aba076d32c3c5106f62d88442b388dde0", null ],
+    [ "init_flags", "classgoto__check__ct.html#a6ac9101131ffedc0ac21a09fa70d8d8d", null ],
     [ "local_bitvector_analysis", "classgoto__check__ct.html#ae7f0946ab15e6ab27188274009ae1eff", null ],
     [ "log", "classgoto__check__ct.html#ad6da4591abe00ef8416c70409cb074ab", null ],
     [ "mode", "classgoto__check__ct.html#a42cbebed06bd2e9e91ce9077df3ab52d", null ],
     [ "name_to_flag", "classgoto__check__ct.html#a5bf8a8745c29dc22b45280641310be0f", null ],
     [ "new_code", "classgoto__check__ct.html#aca9b0f966f37d7f79a73d496b43c4dfa", null ],
     [ "ns", "classgoto__check__ct.html#a49ebd9f1b0f2192b9812a4ca24c8c01d", null ],
-    [ "retain_trivial", "classgoto__check__ct.html#a4405fb72f0d5fea40d17e726bde508ec", null ]
+    [ "retain_trivial", "classgoto__check__ct.html#a4405fb72f0d5fea40d17e726bde508ec", null ],
+    [ "symbol_table", "classgoto__check__ct.html#a4d7520e3083b075cff80d2e0f0a6d4e4", null ]
 ];

@@ -7,6 +7,7 @@ var classcompilet =
     [ "add_input_file", "classcompilet.html#a56a7982125b9cca520900dd85ec523f1", null ],
     [ "add_written_cprover_symbols", "classcompilet.html#ab35a8e0cdaabf3fe15c6ae86a8404eeb", null ],
     [ "compile", "classcompilet.html#a06578e320e728bf7f1e3c927c3d9b943", null ],
+    [ "compiled_object_files", "classcompilet.html#a6a65ff3f157cbc00e7f2fbae5c5e7d16", null ],
     [ "convert_symbols", "classcompilet.html#ac8293f28504d966663e6cbd9ca6d6fff", null ],
     [ "cprover_macro_arities", "classcompilet.html#a8be8a7fd21682f6b5f8d196ac41f54d9", null ],
     [ "doit", "classcompilet.html#a9fdd873f480e25e5d5305f17f311c466", null ],
@@ -26,7 +27,7 @@ var classcompilet =
     [ "libraries", "classcompilet.html#a67ce28bf8f6cdf9b2cec72e94e0f7e84", null ],
     [ "library_paths", "classcompilet.html#afd370f03ae9263f05fd719a7ce638d7c", null ],
     [ "log", "classcompilet.html#adf6f7dca6639c4e4d5b79c2786dd8346", null ],
-    [ "mode", "classcompilet.html#ad50713d6289034c8a54511bbeff9e17e", null ],
+    [ "mode", "classcompilet.html#aea2edf8995770f117abb58a8985f35ec", null ],
     [ "object_file_extension", "classcompilet.html#ab44370609088938fa52164790456cda2", null ],
     [ "object_files", "classcompilet.html#a9513433591e3c031a6eb865051c9fe0b", null ],
     [ "output_directory_object", "classcompilet.html#a817d68b9bd1943d67cbb5319b36e1d45", null ],
@@ -40,5 +41,6 @@ var classcompilet =
     [ "warning_is_fatal", "classcompilet.html#aba8600d987d6267dc51933277f8d7b49", null ],
     [ "working_directory", "classcompilet.html#a240d56d0e37edc9e0c804e92b65b4e1b", null ],
     [ "written_macros", "classcompilet.html#acb566cc3c02075c82427b5558034eeaf", null ],
+    [ "written_object_files", "classcompilet.html#ae49083fbc24bbece30c930bde35726d2", null ],
     [ "wrote_object", "classcompilet.html#a127a4bf54342d4d281f4ee365fa58fcc", null ]
 ];

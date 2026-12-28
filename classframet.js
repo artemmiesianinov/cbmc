@@ -1,9 +1,9 @@
 var classframet =
 [
-    [ "active_loop_infot", "classframet_1_1active__loop__infot.html", "classframet_1_1active__loop__infot" ],
     [ "implicationt", "structframet_1_1implicationt.html", "structframet_1_1implicationt" ],
     [ "loop_infot", "structframet_1_1loop__infot.html", "structframet_1_1loop__infot" ],
-    [ "goto_state_listt", "classframet.html#a218286a29b4c57b199e7bb9c1098ba46", null ],
+    [ "active_loop_infot", "classframet_1_1active__loop__infot.html", "classframet_1_1active__loop__infot" ],
+    [ "goto_state_listt", "classframet.html#a1854fb1297a4630cbd5f9c201ac95e86", null ],
     [ "framet", "classframet.html#a850fbab3deca49ce06cebaf600859e13", null ],
     [ "framet", "classframet.html#ad89548a24619f0b207fdbbeb2706712e", null ],
     [ "add_auxiliary", "classframet.html#a707bad02be9196628a355d46164c9262", null ],
@@ -21,6 +21,7 @@ var classframet =
     [ "goto_state_map", "classframet.html#ac4cfe7809b9310a7ab582a94fb9c4d0c", null ],
     [ "guard_at_function_start", "classframet.html#a163af8f8cf6730e8b6a6ad0002e92eb4", null ],
     [ "hidden_function", "classframet.html#a86cb6ae296e8e15f29c3e7eba48283d8", null ],
+    [ "hidden_function_call", "classframet.html#a326160a836676f24460df6aa03942e93", null ],
     [ "implications", "classframet.html#af7da31fcfcd5cb197f8273bfbd95d5bf", null ],
     [ "invariants", "classframet.html#af062526ee2def6b6acaa4e99a45c215e", null ],
     [ "invariants_set", "classframet.html#a0472faabc9d3dd792dfe28235f3e27fd", null ],

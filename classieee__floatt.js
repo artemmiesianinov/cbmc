@@ -15,10 +15,10 @@ var classieee__floatt =
     [ "ieee_floatt", "classieee__floatt.html#ab24fd41cf593ab93e7fcb0d1c54aaafd", null ],
     [ "ieee_floatt", "classieee__floatt.html#a1c1ddf5603b4c8a4f24099cc999b5d99", null ],
     [ "align", "classieee__floatt.html#aec814c908ab665a6d2fda9687109a83a", null ],
-    [ "build", "classieee__floatt.html#adb9851cd3d54a0f9c724f034d8421fa2", null ],
+    [ "build", "classieee__floatt.html#aa2c9ce7593d5822b2e63e2e6efd41959", null ],
     [ "change_spec", "classieee__floatt.html#ae740cc50e8479ce7d58d697f65af8b2b", null ],
     [ "divide_and_round", "classieee__floatt.html#a51ad4d7d2ddff167d2c766a9336e2c69", null ],
-    [ "from_base10", "classieee__floatt.html#ae5c9ea7dd804adcb099c8f1fccf53b0b", null ],
+    [ "from_base10", "classieee__floatt.html#ab27f70d2beff7a825db1ad42ac85463e", null ],
     [ "from_integer", "classieee__floatt.html#ac3610bb3feecee93a846c0a2eeba76d8", null ],
     [ "operator*=", "classieee__floatt.html#a091ec703b9791966e3fc93abab824d39", null ],
     [ "operator+=", "classieee__floatt.html#a486687e6bd81029de215e88156afd4bd", null ],
@@ -27,8 +27,5 @@ var classieee__floatt =
     [ "round_to_integral", "classieee__floatt.html#af714d5fd822f349693bf012b0706ca33", null ],
     [ "rounding_mode", "classieee__floatt.html#ad1d0abf3c510e28961a9d3c2b8daa90f", null ],
     [ "rounding_mode_expr", "classieee__floatt.html#a7350df2f7646e4ec69e4ac41ad566cfa", null ],
-    [ "to_double", "classieee__floatt.html#aa07f020daf365aeb306dbbd0657282a3", null ],
-    [ "to_float", "classieee__floatt.html#a2028f30cfafda60a9c4003154ca18caa", null ],
-    [ "to_integer", "classieee__floatt.html#a32c000898acbf78263bbfe3b01c36a22", null ],
     [ "_rounding_mode", "classieee__floatt.html#ab8e9bad54e69af48fd575a347a10582b", null ]
 ];

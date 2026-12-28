@@ -1,5 +1,9 @@
 var structconfigt_1_1ansi__ct =
 [
+    [ "argument_evaluation_ordert", "structconfigt_1_1ansi__ct.html#a4fac13753b7adfba6a392b934247a0ba", [
+      [ "LEFT_TO_RIGHT", "structconfigt_1_1ansi__ct.html#a4fac13753b7adfba6a392b934247a0baa3ba9c296d0eb2686b837d4f10e27243b", null ],
+      [ "RIGHT_TO_LEFT", "structconfigt_1_1ansi__ct.html#a4fac13753b7adfba6a392b934247a0baa132e23a80cef8d694ea55b6e790b9e4a", null ]
+    ] ],
     [ "c_standardt", "structconfigt_1_1ansi__ct.html#ac69d70848faf53f13ee574004dda9987", [
       [ "C89", "structconfigt_1_1ansi__ct.html#ac69d70848faf53f13ee574004dda9987a8a9f5c7cf9bfd7a6531d354d7cfc1f01", null ],
       [ "C99", "structconfigt_1_1ansi__ct.html#ac69d70848faf53f13ee574004dda9987ad79a339fadaa631d027ba959da7f1892", null ],
@@ -66,6 +70,7 @@ var structconfigt_1_1ansi__ct =
     [ "set_arch_spec_v850", "structconfigt_1_1ansi__ct.html#a4add4d8cbe540dd619e80db62358f34e", null ],
     [ "set_arch_spec_x32", "structconfigt_1_1ansi__ct.html#a0efa0cc1ba49134b4d67ffb4a736bff0", null ],
     [ "set_arch_spec_x86_64", "structconfigt_1_1ansi__ct.html#ac69b95aea546b36440cad3e8b74a7eac", null ],
+    [ "set_argument_evaluation_order", "structconfigt_1_1ansi__ct.html#a9b6242bd822521cd4671f335c565fd8d", null ],
     [ "set_c11", "structconfigt_1_1ansi__ct.html#ae7f98e2473b7b01b85c77b43d6fd09cd", null ],
     [ "set_c17", "structconfigt_1_1ansi__ct.html#abd8082c40740716b5331afc3e77ccd62", null ],
     [ "set_c23", "structconfigt_1_1ansi__ct.html#a1f6804a57421613a1fdd5c2c98940e78", null ],
@@ -78,8 +83,12 @@ var structconfigt_1_1ansi__ct =
     [ "set_LP64", "structconfigt_1_1ansi__ct.html#ac55c44cf5c59b1757749bd5559c53476", null ],
     [ "string_to_os", "structconfigt_1_1ansi__ct.html#a8d8b2a678761a223387786fc370f7c5b", null ],
     [ "__float128_is_keyword", "structconfigt_1_1ansi__ct.html#a7a2c5fd83cc26b324ae7b76e6eb40fee", null ],
-    [ "alignment", "structconfigt_1_1ansi__ct.html#abee3d3d223361202f82dd400bc393aca", null ],
+    [ "alignment", "structconfigt_1_1ansi__ct.html#a3a1f1f515ac8e081248449148b424a44", null ],
+    [ "allow_anonymous_struct_embedding", "structconfigt_1_1ansi__ct.html#aa583d153c3ccd5ca495199f1772ab794", null ],
     [ "arch", "structconfigt_1_1ansi__ct.html#a6bc9c3ac2fc058af96d8c7dedf8deec2", null ],
+    [ "arch_defines", "structconfigt_1_1ansi__ct.html#a87f1566f156452ec22dacc004627b09a", null ],
+    [ "arch_is_x86_family", "structconfigt_1_1ansi__ct.html#a53b8b2a2a639e477694d34035776e674", null ],
+    [ "argument_evaluation_order", "structconfigt_1_1ansi__ct.html#a4ef32da5f9a133eabaa179e7b0d8bd62", null ],
     [ "bf16_type", "structconfigt_1_1ansi__ct.html#a3c4101388cc403921d3179527ede3d99", null ],
     [ "bool_width", "structconfigt_1_1ansi__ct.html#ac2ca3220900b00e73ae84111ec8de87a", null ],
     [ "c_standard", "structconfigt_1_1ansi__ct.html#a14e10ba8fd42120750e00232e3ba8294", null ],
@@ -104,10 +113,11 @@ var structconfigt_1_1ansi__ct =
     [ "malloc_failure_mode", "structconfigt_1_1ansi__ct.html#af8d644f95dc568592a38c76132b637fe", null ],
     [ "malloc_may_fail", "structconfigt_1_1ansi__ct.html#ab5be1ba83a6b4d0bd2e22612491c7252", null ],
     [ "max_argc", "structconfigt_1_1ansi__ct.html#a5a1ddb0326a2099fbaa8f2bf99e3be0c", null ],
-    [ "memory_operand_size", "structconfigt_1_1ansi__ct.html#ad3b96c01f34e9377b113c20cc6e86b6a", null ],
+    [ "memory_operand_size", "structconfigt_1_1ansi__ct.html#a1645b0ad3184939ea7dfb10ef6c40162", null ],
     [ "mode", "structconfigt_1_1ansi__ct.html#af249a411a92a3effeb3155adbe35ea5c", null ],
     [ "NULL_is_zero", "structconfigt_1_1ansi__ct.html#adc1cba4fe2b1f6716d17f49eda886ec7", null ],
     [ "os", "structconfigt_1_1ansi__ct.html#a3264df7228b249afdb195d42122a612d", null ],
+    [ "os_name", "structconfigt_1_1ansi__ct.html#a3c1e9b79e52aa5b205c7fd1fdae6d281", null ],
     [ "pointer_width", "structconfigt_1_1ansi__ct.html#a592aaee744f051f2e7e09c6901f98b9a", null ],
     [ "preprocessor", "structconfigt_1_1ansi__ct.html#aa82a8dfa7d3d62e82a976df2fa0c1102", null ],
     [ "preprocessor_options", "structconfigt_1_1ansi__ct.html#a854e0e426f201f365d3b46450c42b21f", null ],

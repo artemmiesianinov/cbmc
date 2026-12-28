@@ -1,47 +1,59 @@
 <map id="unary_predicate_exprt" name="unary_predicate_exprt">
-<area shape="rect" id="Node000001" title="A base class for expressions that are predicates, i.e., Boolean&#45;typed, and that take exactly one argu..." alt="" coords="1177,367,1345,392"/>
-<area shape="rect" id="Node000008" href="$classenum__is__in__range__exprt.html" title="A Boolean expression returning true, iff the value of an enum&#45;typed symbol equals one of the enum&#39;s d..." alt="" coords="1396,5,1577,31"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1262,353,1271,289,1293,204,1310,159,1332,115,1359,75,1393,40,1411,29,1414,33,1396,44,1363,78,1336,118,1315,161,1298,205,1276,290,1267,354"/>
-<area shape="rect" id="Node000009" href="$classinitial__state__exprt.html" title=" " alt="" coords="1417,55,1557,80"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1264,353,1277,298,1301,226,1318,189,1338,152,1363,119,1393,89,1415,76,1418,81,1396,93,1367,122,1343,155,1322,191,1306,228,1282,299,1269,354"/>
-<area shape="rect" id="Node000010" href="$classis__cstring__exprt.html" title="A predicate that indicates that a zero&#45;terminated string starts at the given address." alt="" coords="1424,104,1549,129"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1267,352,1283,306,1308,248,1345,189,1367,162,1393,138,1422,123,1425,128,1396,143,1371,166,1349,192,1313,251,1288,308,1272,354"/>
-<area shape="rect" id="Node000011" href="$classis__dynamic__object__exprt.html" title="Evaluates to true if the operand is a pointer to a dynamic object." alt="" coords="1395,153,1579,179"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1271,353,1290,316,1316,272,1351,227,1393,189,1418,176,1420,181,1396,194,1355,231,1321,275,1294,319,1276,355"/>
-<area shape="rect" id="Node000012" href="$classis__invalid__pointer__exprt.html" title=" " alt="" coords="1418,203,1555,243"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1280,355,1328,304,1359,277,1393,253,1417,241,1419,246,1396,258,1363,281,1332,308,1284,358"/>
-<area shape="rect" id="Node000013" href="$classisfinite__exprt.html" title="Evaluates to true if the operand is finite." alt="" coords="1433,268,1540,293"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1292,357,1339,329,1394,302,1432,289,1434,295,1396,307,1341,334,1294,362"/>
-<area shape="rect" id="Node000014" href="$classisinf__exprt.html" title="Evaluates to true if the operand is infinite." alt="" coords="1441,317,1532,343"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="1333,361,1441,337,1442,342,1334,366"/>
-<area shape="rect" id="Node000015" href="$classisnan__exprt.html" title="Evaluates to true if the operand is NaN." alt="" coords="1437,367,1536,392"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="1359,377,1437,377,1437,382,1359,382"/>
-<area shape="rect" id="Node000016" href="$classisnormal__exprt.html" title="Evaluates to true if the operand is a normal number." alt="" coords="1427,416,1547,441"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="1334,392,1428,413,1427,419,1333,398"/>
-<area shape="rect" id="Node000017" href="$classlive__object__exprt.html" title="A predicate that indicates that the object pointed to is live." alt="" coords="1419,465,1554,491"/>
-<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="1294,397,1341,425,1396,452,1429,463,1427,468,1394,456,1339,430,1292,402"/>
-<area shape="rect" id="Node000018" href="$classonehot0__exprt.html" title="A Boolean expression returning true iff the given operand consists of exactly one &#39;0&#39; and &#39;1&#39; otherwi..." alt="" coords="1429,515,1545,540"/>
-<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="1283,401,1331,452,1362,478,1396,501,1430,514,1428,519,1393,506,1359,483,1327,456,1279,404"/>
-<area shape="rect" id="Node000019" href="$classonehot__exprt.html" title="A Boolean expression returning true iff the given operand consists of exactly one &#39;1&#39; and &#39;0&#39; otherwi..." alt="" coords="1433,564,1541,589"/>
-<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="1277,403,1296,437,1323,477,1356,517,1396,550,1434,566,1431,571,1393,555,1353,521,1319,480,1292,440,1273,406"/>
-<area shape="rect" id="Node000020" href="$classsign__exprt.html" title="Sign of an expression Predicate is true if _op is negative, false otherwise." alt="" coords="1441,613,1532,639"/>
-<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="1273,404,1289,447,1315,500,1351,554,1372,579,1396,600,1418,612,1442,619,1440,624,1416,617,1393,604,1368,582,1346,558,1311,503,1285,449,1268,406"/>
-<area shape="rect" id="Node000021" href="$classunary__overflow__exprt.html" title="A Boolean expression returning true, iff operation kind would result in an overflow when applied to t..." alt="" coords="1405,663,1568,688"/>
-<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="1270,405,1284,457,1308,523,1345,591,1369,622,1396,649,1415,660,1412,665,1393,653,1365,626,1341,594,1303,525,1279,459,1265,406"/>
-<area shape="rect" id="Node000023" href="$classwriteable__object__exprt.html" title="A predicate that indicates that the object pointed to is writeable." alt="" coords="1401,712,1572,737"/>
-<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="1268,405,1279,466,1301,545,1318,587,1339,628,1365,666,1396,699,1413,710,1411,714,1393,703,1361,669,1335,631,1313,589,1296,547,1274,467,1263,406"/>
-<area shape="rect" id="Node000002" href="$classunary__exprt.html" title="Generic base class for unary expressions." alt="" coords="1028,367,1128,392"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1142,377,1177,377,1177,382,1142,382"/>
-<area shape="rect" id="Node000003" href="$classexpr__protectedt.html" title="Base class for all expressions." alt="" coords="853,367,979,392"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="992,377,1028,377,1028,382,992,382"/>
-<area shape="rect" id="Node000004" href="$classexprt.html" title="Base class for all expressions." alt="" coords="748,367,804,392"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="818,377,853,377,853,382,818,382"/>
-<area shape="rect" id="Node000005" href="$classirept.html" title="There are a large number of kinds of tree structured or tree&#45;like data in CPROVER." alt="" coords="647,367,699,392"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="712,377,748,377,748,382,712,382"/>
-<area shape="rect" id="Node000006" href="$classsharing__treet.html" title=" " alt="" coords="431,352,597,407"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="611,377,647,377,647,382,611,382"/>
-<area shape="rect" id="Node000007" href="$classsharing__treet.html" title="Base class for tree&#45;like data structures with sharing." alt="" coords="5,359,187,399"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="200,377,431,377,431,382,200,382"/>
-<area shape="rect" id="Node000022" href="$classunary__minus__overflow__exprt.html" title="A Boolean expression returning true, iff negation would result in an overflow when applied to the (si..." alt="" coords="1628,655,1797,695"/>
-<area shape="poly" id="edge21_Node000021_Node000022" title=" " alt="" coords="1582,673,1628,673,1628,678,1582,678"/>
+<area shape="rect" id="Node000001" title="A base class for expressions that are predicates, i.e., Boolean&#45;typed, and that take exactly one argu..." alt="" coords="1187,541,1354,569"/>
+<area shape="rect" id="Node000008" href="$classenum__is__in__range__exprt.html" title="A Boolean expression returning true, iff the value of an enum&#45;typed symbol equals one of the enum&#39;s d..." alt="" coords="1405,5,1586,33"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1273,525,1288,419,1314,274,1332,201,1352,134,1376,80,1402,44,1424,32,1420,35,1406,48,1380,83,1357,136,1337,202,1320,275,1293,419,1278,527"/>
+<area shape="rect" id="Node000009" href="$classinitial__state__exprt.html" title=" " alt="" coords="1426,57,1565,85"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1274,525,1290,428,1318,299,1336,234,1355,176,1378,128,1402,96,1427,83,1423,86,1405,100,1382,131,1360,178,1341,236,1323,300,1295,429,1278,528"/>
+<area shape="rect" id="Node000010" href="$classis__cstring__exprt.html" title="A predicate that indicates that a zero&#45;terminated string starts at the given address." alt="" coords="1433,109,1558,137"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1270,524,1275,449,1282,400,1293,347,1310,292,1333,239,1363,190,1402,148,1435,132,1431,135,1405,152,1367,193,1338,242,1315,294,1298,348,1287,401,1280,450,1274,527"/>
+<area shape="rect" id="Node000011" href="$classis__dynamic__object__exprt.html" title="Evaluates to true if the operand is a pointer to a dynamic object." alt="" coords="1404,161,1587,189"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1272,524,1281,459,1302,371,1319,324,1341,278,1368,236,1402,198,1417,191,1422,188,1405,203,1373,239,1346,281,1324,326,1307,372,1286,460,1276,527"/>
+<area shape="rect" id="Node000012" href="$classis__invalid__pointer__exprt.html" title=" " alt="" coords="1427,213,1564,258"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1276,524,1289,471,1314,403,1351,331,1374,298,1402,268,1425,255,1429,253,1405,272,1379,301,1355,334,1319,405,1294,473,1280,528"/>
+<area shape="rect" id="Node000013" href="$classisfinite__exprt.html" title="Evaluates to true if the operand is finite." alt="" coords="1442,281,1548,309"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1278,525,1294,480,1320,425,1355,368,1377,342,1402,320,1421,308,1444,302,1440,304,1423,313,1405,324,1381,346,1360,372,1324,427,1299,482,1282,528"/>
+<area shape="rect" id="Node000014" href="$classisinf__exprt.html" title="Evaluates to true if the operand is infinite." alt="" coords="1450,333,1540,361"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="1283,525,1301,491,1328,449,1362,407,1402,372,1425,359,1452,353,1447,355,1427,364,1405,376,1366,411,1332,452,1306,494,1287,529"/>
+<area shape="rect" id="Node000015" href="$classisnan__exprt.html" title="Evaluates to true if the operand is NaN." alt="" coords="1447,385,1544,413"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="1290,527,1337,475,1368,447,1402,423,1449,408,1444,410,1405,428,1372,451,1341,479,1293,531"/>
+<area shape="rect" id="Node000016" href="$classisnormal__exprt.html" title="Evaluates to true if the operand is a normal number." alt="" coords="1436,437,1555,465"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="1304,530,1350,502,1403,475,1440,465,1435,467,1405,480,1352,507,1307,535"/>
+<area shape="rect" id="Node000017" href="$classlive__object__exprt.html" title="A predicate that indicates that the object pointed to is live." alt="" coords="1429,489,1562,517"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="1348,535,1435,517,1430,518,1349,540"/>
+<area shape="rect" id="Node000018" href="$classonehot0__exprt.html" title="A Boolean expression returning true iff the given operand contains at most one &#39;1&#39;,..." alt="" coords="1438,541,1553,569"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="1369,553,1440,555,1435,556,1370,558"/>
+<area shape="rect" id="Node000019" href="$classonehot__exprt.html" title="A Boolean expression returning true iff the given operand consists of exactly one &#39;1&#39; and &#39;0&#39; otherwi..." alt="" coords="1442,593,1549,621"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="1348,570,1444,595,1438,595,1349,576"/>
+<area shape="rect" id="Node000020" href="$classreduction__and__exprt.html" title="Boolean reduction: true iff every bit of the operand is 1." alt="" coords="1418,645,1572,673"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="1306,575,1352,603,1405,630,1440,645,1435,645,1403,635,1350,608,1305,581"/>
+<area shape="rect" id="Node000021" href="$classreduction__nand__exprt.html" title="Boolean reduction: negation of reduction_and_exprt." alt="" coords="1414,697,1576,725"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="1293,579,1341,632,1372,659,1405,682,1433,697,1428,697,1402,687,1368,663,1337,636,1291,584"/>
+<area shape="rect" id="Node000022" href="$classreduction__nor__exprt.html" title="Boolean reduction: negation of reduction_or_exprt." alt="" coords="1420,749,1571,777"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="1286,580,1306,617,1332,658,1366,699,1405,734,1429,749,1424,748,1402,739,1362,703,1328,661,1301,619,1284,585"/>
+<area shape="rect" id="Node000023" href="$classreduction__or__exprt.html" title="Boolean reduction: true iff any bit of the operand is 1." alt="" coords="1424,801,1567,829"/>
+<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="1281,581,1299,628,1324,683,1360,739,1381,764,1405,786,1427,801,1422,800,1402,791,1377,768,1355,742,1320,685,1294,630,1279,586"/>
+<area shape="rect" id="Node000024" href="$classreduction__xnor__exprt.html" title="Boolean reduction: negation of reduction_xor_exprt." alt="" coords="1416,853,1575,881"/>
+<area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="1279,582,1293,638,1317,707,1354,778,1378,810,1405,838,1425,853,1420,852,1402,843,1374,814,1349,781,1312,709,1288,640,1276,587"/>
+<area shape="rect" id="Node000025" href="$classreduction__xor__exprt.html" title="Boolean reduction: XOR (parity) of all bits in the operand." alt="" coords="1420,905,1570,933"/>
+<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="1276,582,1288,648,1310,730,1327,774,1348,816,1374,856,1405,890,1425,905,1420,904,1402,895,1370,859,1343,819,1322,776,1305,732,1283,649,1273,587"/>
+<area shape="rect" id="Node000026" href="$classsign__exprt.html" title="Sign of an expression Predicate is true if _op is negative, false otherwise." alt="" coords="1451,957,1540,985"/>
+<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="1275,583,1283,657,1303,753,1320,805,1342,855,1370,902,1405,942,1427,956,1453,967,1448,966,1424,961,1402,947,1366,905,1337,857,1315,807,1298,755,1278,658,1272,587"/>
+<area shape="rect" id="Node000027" href="$classunary__overflow__exprt.html" title="A Boolean expression returning true, iff operation kind would result in an overflow when applied to t..." alt="" coords="1414,1009,1576,1037"/>
+<area shape="poly" id="edge26_Node000001_Node000027" title=" " alt="" coords="1273,582,1278,666,1284,719,1295,777,1312,836,1335,894,1366,948,1405,995,1424,1010,1419,1008,1402,998,1361,951,1330,896,1307,838,1290,778,1279,720,1273,666,1270,587"/>
+<area shape="rect" id="Node000029" href="$classwriteable__object__exprt.html" title="A predicate that indicates that the object pointed to is writeable." alt="" coords="1410,1061,1580,1089"/>
+<area shape="poly" id="edge28_Node000001_Node000029" title=" " alt="" coords="1277,582,1294,688,1321,827,1339,897,1359,961,1381,1012,1406,1047,1424,1062,1419,1060,1402,1050,1377,1015,1354,963,1334,899,1316,828,1289,689,1274,587"/>
+<area shape="rect" id="Node000002" href="$classunary__exprt.html" title="Generic base class for unary expressions." alt="" coords="1038,541,1138,569"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1153,553,1189,555,1184,556,1154,558"/>
+<area shape="rect" id="Node000003" href="$classexpr__protectedt.html" title="Base class for all expressions." alt="" coords="865,541,989,569"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1004,553,1040,555,1035,556,1005,558"/>
+<area shape="rect" id="Node000004" href="$classexprt.html" title="Base class for all expressions." alt="" coords="760,541,815,569"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="830,553,867,554,862,556,832,558"/>
+<area shape="rect" id="Node000005" href="$classirept.html" title="There are a large number of kinds of tree structured or tree&#45;like data in CPROVER." alt="" coords="659,541,711,569"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="725,553,762,554,757,556,727,558"/>
+<area shape="rect" id="Node000006" href="$classsharing__treet.html" title=" " alt="" coords="445,524,610,586"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="625,553,661,554,657,556,626,558"/>
+<area shape="rect" id="Node000007" href="$classsharing__treet.html" title="Base class for tree&#45;like data structures with sharing." alt="" coords="5,533,186,578"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="200,553,446,553,442,557,202,558"/>
+<area shape="rect" id="Node000028" href="$classunary__minus__overflow__exprt.html" title="A Boolean expression returning true, iff negation would result in an overflow when applied to the (si..." alt="" coords="1636,1001,1805,1046"/>
+<area shape="poly" id="edge27_Node000027_Node000028" title=" " alt="" coords="1592,1021,1639,1023,1633,1023,1592,1026"/>
 </map>

@@ -1,65 +1,69 @@
 <map id="/home/runner/work/cbmc/cbmc/src/solvers/strings/string_concatenation_builtin_function.cpp" name="/home/runner/work/cbmc/cbmc/src/solvers/strings/string_concatenation_builtin_function.cpp">
-<area shape="rect" id="Node000001" title="Builtin functions for string concatenations." alt="" coords="226,5,437,75"/>
-<area shape="rect" id="Node000002" href="$string__concatenation__builtin__function_8h.html" title="Builtin functions for string concatenations." alt="" coords="179,123,337,163"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="309,77,282,113,278,109,304,74"/>
-<area shape="rect" id="Node000029" title=" " alt="" coords="362,130,447,155"/>
-<area shape="poly" id="edge38_Node000001_Node000029" title=" " alt="" coords="358,74,390,117,386,120,354,77"/>
-<area shape="rect" id="Node000003" href="$string__insertion__builtin__function_8h.html" title=" " alt="" coords="173,211,343,251"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="261,163,261,197,255,197,255,163"/>
-<area shape="rect" id="Node000004" href="$string__builtin__function_8h.html" title=" " alt="" coords="169,299,347,324"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="261,251,261,285,255,285,255,251"/>
-<area shape="rect" id="Node000005" href="$string__constraint__generator_8h.html" title="Generates string constraints to link results from string functions with their arguments." alt="" coords="353,372,565,397"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="291,322,415,365,413,370,289,327"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="1015,680,1077,705"/>
-<area shape="poly" id="edge37_Node000004_Node000014" title=" " alt="" coords="348,318,548,338,785,369,893,389,982,411,1043,436,1060,449,1066,463,1066,547,1062,612,1053,667,1048,666,1056,612,1061,547,1061,465,1055,452,1040,440,980,416,892,394,784,375,548,343,347,323"/>
-<area shape="rect" id="Node000034" href="$string__expr_8h.html" title="String expressions for the string solver." alt="" coords="266,533,397,559"/>
-<area shape="poly" id="edge36_Node000004_Node000034" title=" " alt="" coords="235,326,186,354,134,393,114,415,101,438,99,461,109,484,131,499,166,512,253,531,252,537,164,517,128,504,105,487,94,462,96,436,109,412,130,389,183,350,232,322"/>
-<area shape="rect" id="Node000061" href="$mathematical__expr_8h.html" title="API to expression classes for &#39;mathematical&#39; expressions." alt="" coords="5,533,191,559"/>
-<area shape="poly" id="edge30_Node000004_Node000061" title=" " alt="" coords="210,327,165,345,143,358,124,374,112,389,103,407,94,447,93,486,96,519,91,520,87,486,88,446,98,405,107,387,120,370,140,353,163,340,208,322"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="522,453,581,478"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="475,395,529,442,526,446,471,400"/>
-<area shape="rect" id="Node000007" href="$string__constraint_8h.html" title="Defines string constraints." alt="" coords="605,445,764,485"/>
-<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="493,395,618,438,617,443,491,400"/>
-<area shape="poly" id="edge26_Node000005_Node000034" title=" " alt="" coords="452,399,352,524,347,520,448,396"/>
-<area shape="rect" id="Node000054" href="$refined__string__type_8h.html" title="Type for string expressions used by the string solver." alt="" coords="337,607,496,632"/>
-<area shape="poly" id="edge24_Node000005_Node000054" title=" " alt="" coords="460,398,424,594,419,593,455,397"/>
-<area shape="rect" id="Node000057" href="$replace__expr_8h.html" title=" " alt="" coords="538,607,655,632"/>
-<area shape="poly" id="edge25_Node000005_Node000057" title=" " alt="" coords="463,397,474,469,489,515,512,557,535,580,561,598,558,602,531,584,508,560,484,517,469,470,457,398"/>
-<area shape="rect" id="Node000058" title=" " alt="" coords="840,453,975,478"/>
-<area shape="poly" id="edge19_Node000005_Node000058" title=" " alt="" coords="536,395,821,443,844,447,843,452,820,448,535,400"/>
-<area shape="rect" id="Node000042" href="$deprecate_8h.html" title=" " alt="" coords="247,453,346,478"/>
-<area shape="poly" id="edge20_Node000005_Node000042" title=" " alt="" coords="437,400,334,449,331,444,435,395"/>
-<area shape="rect" id="Node000059" href="$namespace_8h.html" title=" " alt="" coords="891,533,1025,559"/>
-<area shape="poly" id="edge21_Node000005_Node000059" title=" " alt="" coords="566,391,670,408,725,423,778,443,794,452,805,462,830,483,874,507,917,526,915,531,872,511,827,488,802,466,791,457,776,448,724,428,669,414,565,396"/>
-<area shape="rect" id="Node000060" href="$array__pool_8h.html" title="Associates arrays and length to pointers, so that the string refinement can transform builtin functio..." alt="" coords="120,453,223,478"/>
-<area shape="poly" id="edge27_Node000005_Node000060" title=" " alt="" coords="416,400,236,448,224,451,222,446,235,443,414,395"/>
-<area shape="rect" id="Node000008" href="$format__expr_8h.html" title=" " alt="" coords="727,533,866,559"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="713,483,770,523,767,527,710,488"/>
-<area shape="poly" id="edge11_Node000007_Node000034" title=" " alt="" coords="606,487,397,533,396,528,604,482"/>
-<area shape="rect" id="Node000056" href="$union__find__replace_8h.html" title=" " alt="" coords="522,533,703,559"/>
-<area shape="poly" id="edge17_Node000007_Node000056" title=" " alt="" coords="669,487,635,525,631,521,665,484"/>
-<area shape="rect" id="Node000013" href="$irep_8h.html" title=" " alt="" coords="783,607,842,632"/>
-<area shape="poly" id="edge8_Node000008_Node000013" title=" " alt="" coords="802,558,810,593,805,594,797,560"/>
-<area shape="poly" id="edge9_Node000013_Node000014" title=" " alt="" coords="843,627,1002,675,1001,680,841,632"/>
-<area shape="rect" id="Node000015" href="$src_2util_2invariant_8h.html" title=" " alt="" coords="301,753,393,779"/>
-<area shape="poly" id="edge10_Node000013_Node000015" title=" " alt="" coords="784,632,398,752,397,747,782,627"/>
-<area shape="poly" id="edge12_Node000034_Node000054" title=" " alt="" coords="347,557,394,596,391,600,343,561"/>
-<area shape="rect" id="Node000038" href="$std__expr_8h.html" title="API to expression classes." alt="" coords="216,607,305,632"/>
-<area shape="poly" id="edge13_Node000034_Node000038" title=" " alt="" coords="322,561,284,599,280,595,318,557"/>
-<area shape="poly" id="edge16_Node000038_Node000015" title=" " alt="" coords="278,630,301,651,323,679,337,709,345,739,340,741,332,711,318,681,297,655,274,634"/>
-<area shape="rect" id="Node000039" href="$expr__cast_8h.html" title="Templated functions to cast to specific exprt&#45;derived classes." alt="" coords="212,680,309,705"/>
-<area shape="poly" id="edge14_Node000038_Node000039" title=" " alt="" coords="263,632,263,666,258,666,258,632"/>
-<area shape="poly" id="edge15_Node000039_Node000015" title=" " alt="" coords="276,703,324,742,321,747,273,707"/>
-<area shape="poly" id="edge18_Node000056_Node000057" title=" " alt="" coords="613,560,605,594,600,593,607,558"/>
-<area shape="poly" id="edge23_Node000059_Node000013" title=" " alt="" coords="936,561,850,603,847,598,933,556"/>
-<area shape="poly" id="edge22_Node000059_Node000015" title=" " alt="" coords="949,561,910,597,855,634,797,662,736,685,612,722,498,746,408,760,407,755,497,741,611,717,734,680,795,657,853,630,906,593,945,557"/>
-<area shape="poly" id="edge29_Node000060_Node000034" title=" " alt="" coords="196,476,297,525,295,530,193,480"/>
-<area shape="poly" id="edge28_Node000060_Node000038" title=" " alt="" coords="180,477,249,594,245,596,176,479"/>
-<area shape="poly" id="edge35_Node000061_Node000038" title=" " alt="" coords="125,556,223,599,220,603,123,561"/>
-<area shape="rect" id="Node000062" href="$mathematical__types_8h.html" title="Mathematical types." alt="" coords="22,607,190,632"/>
-<area shape="poly" id="edge31_Node000061_Node000062" title=" " alt="" coords="102,559,106,593,101,593,97,559"/>
-<area shape="poly" id="edge33_Node000062_Node000015" title=" " alt="" coords="118,631,153,666,201,703,249,728,296,746,295,751,247,733,198,708,150,670,115,634"/>
-<area shape="poly" id="edge32_Node000062_Node000039" title=" " alt="" coords="132,630,224,672,222,677,130,634"/>
-<area shape="rect" id="Node000043" href="$type_8h.html" title="Defines typet, type_with_subtypet and type_with_subtypest." alt="" coords="73,680,136,705"/>
-<area shape="poly" id="edge34_Node000062_Node000043" title=" " alt="" coords="108,632,108,667,102,666,103,632"/>
+<area shape="rect" id="Node000001" title="Builtin functions for string concatenations." alt="" coords="812,5,1021,84"/>
+<area shape="rect" id="Node000002" href="$string__concatenation__builtin__function_8h.html" title="Builtin functions for string concatenations." alt="" coords="766,132,923,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="892,83,869,121,865,117,889,87"/>
+<area shape="rect" id="Node000030" title=" " alt="" coords="948,140,1032,168"/>
+<area shape="poly" id="edge41_Node000001_Node000030" title=" " alt="" coords="943,82,975,128,970,127,942,87"/>
+<area shape="rect" id="Node000003" href="$string__insertion__builtin__function_8h.html" title=" " alt="" coords="759,225,930,269"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="846,175,847,210,842,208,843,179"/>
+<area shape="rect" id="Node000004" href="$string__builtin__function_8h.html" title=" " alt="" coords="755,317,934,345"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="846,267,847,303,842,300,843,272"/>
+<area shape="rect" id="Node000005" href="$string__constraint__generator_8h.html" title="Generates string constraints to link results from string functions with their arguments." alt="" coords="559,393,770,421"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="810,347,711,389,709,385,815,344"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="5,713,68,740"/>
+<area shape="poly" id="edge40_Node000004_Node000014" title=" " alt="" coords="752,341,549,364,304,397,192,417,100,440,38,465,22,478,16,490,16,576,22,641,32,697,27,698,17,642,11,577,11,489,18,474,36,460,99,435,191,412,303,392,548,359,757,339"/>
+<area shape="rect" id="Node000035" href="$string__expr_8h.html" title="String expressions for the string solver." alt="" coords="731,561,862,589"/>
+<area shape="poly" id="edge39_Node000004_Node000035" title=" " alt="" coords="867,343,912,374,957,415,975,439,985,464,987,490,976,515,956,536,932,551,905,562,878,570,876,564,903,557,929,547,953,532,972,512,981,489,980,465,970,442,953,419,908,378,867,348"/>
+<area shape="rect" id="Node000063" href="$mathematical__expr_8h.html" title="API to expression classes for &#39;mathematical&#39; expressions." alt="" coords="958,561,1142,589"/>
+<area shape="poly" id="edge31_Node000004_Node000063" title=" " alt="" coords="885,343,927,362,965,391,995,429,1017,471,1045,547,1040,545,1013,473,990,432,961,395,924,367,885,348"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="778,477,836,505"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="688,419,774,469,768,469,687,424"/>
+<area shape="rect" id="Node000007" href="$string__constraint_8h.html" title="Defines string constraints." alt="" coords="287,469,444,513"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="614,423,461,466,459,462,619,420"/>
+<area shape="poly" id="edge27_Node000005_Node000035" title=" " alt="" coords="676,419,780,549,774,549,674,424"/>
+<area shape="rect" id="Node000056" href="$refined__string__type_8h.html" title="Type for string expressions used by the string solver." alt="" coords="676,637,834,665"/>
+<area shape="poly" id="edge25_Node000005_Node000056" title=" " alt="" coords="669,419,688,493,722,588,740,625,735,623,717,590,683,495,666,424"/>
+<area shape="rect" id="Node000040" href="$deprecate_8h.html" title=" " alt="" coords="627,713,726,740"/>
+<area shape="poly" id="edge21_Node000005_Node000040" title=" " alt="" coords="665,419,662,522,663,593,667,664,672,699,668,696,662,665,658,593,657,522,662,423"/>
+<area shape="rect" id="Node000059" href="$replace__expr_8h.html" title=" " alt="" coords="406,637,523,665"/>
+<area shape="poly" id="edge26_Node000005_Node000059" title=" " alt="" coords="556,413,478,421,395,432,323,448,296,458,277,471,251,498,237,527,236,556,241,572,250,587,272,603,306,616,393,638,388,639,305,621,269,607,247,591,236,574,230,557,231,525,247,495,273,467,294,454,322,443,394,426,477,416,561,411"/>
+<area shape="rect" id="Node000060" href="$constexpr_8def.html" title=" " alt="" coords="468,477,602,505"/>
+<area shape="poly" id="edge20_Node000005_Node000060" title=" " alt="" coords="646,420,570,471,567,466,641,423"/>
+<area shape="rect" id="Node000061" href="$namespace_8h.html" title=" " alt="" coords="51,561,184,589"/>
+<area shape="poly" id="edge22_Node000005_Node000061" title=" " alt="" coords="556,414,462,423,359,434,268,450,231,460,204,471,182,487,163,507,134,549,129,546,158,504,179,483,202,466,230,455,267,444,359,428,462,417,561,412"/>
+<area shape="rect" id="Node000062" href="$array__pool_8h.html" title="Associates arrays and length to pointers, so that the string refinement can transform builtin functio..." alt="" coords="860,477,962,505"/>
+<area shape="poly" id="edge28_Node000005_Node000062" title=" " alt="" coords="705,419,849,466,860,472,855,472,848,471,705,424"/>
+<area shape="rect" id="Node000008" href="$format__expr_8h.html" title=" " alt="" coords="260,561,397,589"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="358,512,343,548,339,545,354,516"/>
+<area shape="poly" id="edge11_Node000007_Node000035" title=" " alt="" coords="444,508,457,511,718,560,714,562,456,516,445,514"/>
+<area shape="rect" id="Node000058" href="$union__find__replace_8h.html" title=" " alt="" coords="421,561,601,589"/>
+<area shape="poly" id="edge18_Node000007_Node000058" title=" " alt="" coords="405,511,477,553,472,554,404,517"/>
+<area shape="rect" id="Node000013" href="$irep_8h.html" title=" " alt="" coords="277,637,335,665"/>
+<area shape="poly" id="edge8_Node000008_Node000013" title=" " alt="" coords="326,587,317,624,312,621,323,592"/>
+<area shape="poly" id="edge9_Node000013_Node000014" title=" " alt="" coords="276,663,84,715,82,710,277,657"/>
+<area shape="rect" id="Node000015" href="$src_2util_2invariant_8h.html" title=" " alt="" coords="807,788,898,816"/>
+<area shape="poly" id="edge10_Node000013_Node000015" title=" " alt="" coords="336,658,616,738,794,786,789,786,614,743,335,664"/>
+<area shape="poly" id="edge12_Node000035_Node000056" title=" " alt="" coords="791,588,772,625,768,621,787,591"/>
+<area shape="rect" id="Node000039" href="$std__expr_8h.html" title="API to expression classes." alt="" coords="859,637,947,665"/>
+<area shape="poly" id="edge13_Node000035_Node000039" title=" " alt="" coords="816,587,875,628,869,628,815,592"/>
+<area shape="poly" id="edge17_Node000039_Node000015" title=" " alt="" coords="883,664,857,687,838,714,834,728,834,744,841,776,837,773,829,744,828,728,833,712,853,683,878,666"/>
+<area shape="poly" id="edge14_Node000039_Node000040" title=" " alt="" coords="865,665,732,710,731,705,860,666"/>
+<area shape="rect" id="Node000041" href="$expr__cast_8h.html" title="Templated functions to cast to specific exprt&#45;derived classes." alt="" coords="847,713,943,740"/>
+<area shape="poly" id="edge15_Node000039_Node000041" title=" " alt="" coords="904,663,900,699,896,695,900,667"/>
+<area shape="poly" id="edge16_Node000041_Node000015" title=" " alt="" coords="890,740,869,777,866,773,885,742"/>
+<area shape="poly" id="edge19_Node000058_Node000059" title=" " alt="" coords="505,588,483,626,479,622,501,591"/>
+<area shape="poly" id="edge24_Node000061_Node000013" title=" " alt="" coords="151,587,264,631,260,634,151,592"/>
+<area shape="poly" id="edge23_Node000061_Node000015" title=" " alt="" coords="136,587,193,624,266,662,336,690,409,714,556,752,689,777,794,794,789,794,688,782,555,757,407,720,334,695,263,667,191,628,136,592"/>
+<area shape="poly" id="edge30_Node000062_Node000035" title=" " alt="" coords="895,504,828,555,826,550,890,507"/>
+<area shape="poly" id="edge29_Node000062_Node000039" title=" " alt="" coords="912,503,907,623,902,620,909,507"/>
+<area shape="poly" id="edge38_Node000063_Node000039" title=" " alt="" coords="1026,589,944,632,942,627,1021,590"/>
+<area shape="rect" id="Node000064" href="$mathematical__types_8h.html" title="Mathematical types." alt="" coords="972,637,1139,665"/>
+<area shape="poly" id="edge32_Node000063_Node000064" title=" " alt="" coords="1052,587,1055,623,1051,620,1049,592"/>
+<area shape="poly" id="edge34_Node000064_Node000015" title=" " alt="" coords="1045,664,1006,702,957,743,892,783,890,778,954,738,1003,698,1040,666"/>
+<area shape="poly" id="edge33_Node000064_Node000041" title=" " alt="" coords="1029,665,938,708,937,703,1024,666"/>
+<area shape="rect" id="Node000037" href="$mp__arith_8h.html" title=" " alt="" coords="1018,713,1109,740"/>
+<area shape="poly" id="edge35_Node000064_Node000037" title=" " alt="" coords="1058,663,1062,699,1058,695,1055,667"/>
+<area shape="rect" id="Node000044" href="$type_8h.html" title="Defines typet, type_with_subtypet and type_with_subtypest." alt="" coords="1133,713,1196,740"/>
+<area shape="poly" id="edge37_Node000064_Node000044" title=" " alt="" coords="1075,663,1135,704,1130,703,1074,668"/>
+<area shape="poly" id="edge36_Node000037_Node000015" title=" " alt="" coords="1028,740,905,785,904,780,1023,741"/>
 </map>

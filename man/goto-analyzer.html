@@ -29,12 +29,22 @@ for:</p>
 <blockquote>
 <p>What <em>task</em> to perform after the abstract interpreter has
 run.</p>
+</blockquote>
+<blockquote>
 <p>How to format the <em>output</em>.</p>
+</blockquote>
+<blockquote>
 <p>Which <em>abstract interpreter</em> is used.</p>
+</blockquote>
+<blockquote>
 <p>Which <em>domain</em> is used to describe the state of the program at
 a point during execution.</p>
+</blockquote>
+<blockquote>
 <p>How the <em>history</em> of the control flow of the program
 determines the number of points of execution.</p>
+</blockquote>
+<blockquote>
 <p>The <em>storage</em> that links points of execution and domains.</p>
 </blockquote>
 <h1>OPTIONS</h1>
@@ -498,7 +508,9 @@ program.</p>
 <p>set C language standard (default: c11)</p>
 </dd>
 <dt><strong>--cpp98</strong>, <strong>--cpp03</strong>,
-<strong>--cpp11</strong></dt>
+<strong>--cpp11</strong>, <strong>--cpp14</strong>,
+<strong>--cpp17</strong>, <strong>--cpp20</strong>,
+<strong>--cpp23</strong>, <strong>--cpp26</strong></dt>
 <dd>
 <p>set C++ language standard (default: cpp98)</p>
 </dd>
@@ -539,15 +551,16 @@ program.</p>
 <p>Set analysis architecture, which defaults to the host architecture.
 Use one of: <strong>alpha</strong>, <strong>arm</strong>,
 <strong>arm64</strong>, <strong>armel</strong>, <strong>armhf</strong>,
-<strong>hppa</strong>, <strong>i386</strong>, <strong>ia64</strong>,
-<strong>mips</strong>, <strong>mips64</strong>,
-<strong>mips64el</strong>, <strong>mipsel</strong>,
-<strong>mipsn32</strong>, <strong>mipsn32el</strong>,
-<strong>powerpc</strong>, <strong>ppc64</strong>,
-<strong>ppc64le</strong>, <strong>riscv64</strong>,
-<strong>s390</strong>, <strong>s390x</strong>, <strong>sh4</strong>,
-<strong>sparc</strong>, <strong>sparc64</strong>, <strong>v850</strong>,
-<strong>x32</strong>, <strong>x86_64</strong>, or
+<strong>emscripten</strong>, <strong>hppa</strong>,
+<strong>i386</strong>, <strong>ia64</strong>,
+<strong>loongarch64</strong>, <strong>mips</strong>,
+<strong>mips64</strong>, <strong>mips64el</strong>,
+<strong>mipsel</strong>, <strong>mipsn32</strong>,
+<strong>mipsn32el</strong>, <strong>powerpc</strong>,
+<strong>ppc64</strong>, <strong>ppc64le</strong>,
+<strong>riscv64</strong>, <strong>s390</strong>, <strong>s390x</strong>,
+<strong>sh4</strong>, <strong>sparc</strong>, <strong>sparc64</strong>,
+<strong>v850</strong>, <strong>x32</strong>, <strong>x86_64</strong>, or
 <strong>none</strong>.</p>
 </dd>
 <dt><strong>--os</strong> <em>os</em></dt>
@@ -569,7 +582,10 @@ system. Use one of: <strong>freebsd</strong>, <strong>linux</strong>,
 <strong>--LP32</strong></dt>
 <dd>
 <p>Set width of int, long and pointers, but don't override default
-architecture and operating system.</p>
+architecture and operating system, except that a change of pointer width
+selects <strong>i386</strong> or <strong>x86_64</strong> on
+<strong>i386</strong>, <strong>x32</strong> and
+<strong>x86_64</strong>.</p>
 </dd>
 <dt><strong>--16</strong>, <strong>--32</strong>,
 <strong>--64</strong></dt>
@@ -685,6 +701,11 @@ range</p>
 <dt><strong>--pointer-primitive-check</strong></dt>
 <dd>
 <p>checks that all pointers in pointer primitives are valid or null</p>
+</dd>
+<dt><strong>--uninitialized-check</strong></dt>
+<dd>
+<p>check for reads of uninitialized local variables whose address has
+never been taken (undefined behavior)</p>
 </dd>
 <dt><strong>--retain-trivial-checks</strong></dt>
 <dd>

@@ -330,15 +330,16 @@ field.</p>
 <p>Set analysis architecture, which defaults to the host architecture.
 Use one of: <strong>alpha</strong>, <strong>arm</strong>,
 <strong>arm64</strong>, <strong>armel</strong>, <strong>armhf</strong>,
-<strong>hppa</strong>, <strong>i386</strong>, <strong>ia64</strong>,
-<strong>mips</strong>, <strong>mips64</strong>,
-<strong>mips64el</strong>, <strong>mipsel</strong>,
-<strong>mipsn32</strong>, <strong>mipsn32el</strong>,
-<strong>powerpc</strong>, <strong>ppc64</strong>,
-<strong>ppc64le</strong>, <strong>riscv64</strong>,
-<strong>s390</strong>, <strong>s390x</strong>, <strong>sh4</strong>,
-<strong>sparc</strong>, <strong>sparc64</strong>, <strong>v850</strong>,
-<strong>x32</strong>, <strong>x86_64</strong>, or
+<strong>emscripten</strong>, <strong>hppa</strong>,
+<strong>i386</strong>, <strong>ia64</strong>,
+<strong>loongarch64</strong>, <strong>mips</strong>,
+<strong>mips64</strong>, <strong>mips64el</strong>,
+<strong>mipsel</strong>, <strong>mipsn32</strong>,
+<strong>mipsn32el</strong>, <strong>powerpc</strong>,
+<strong>ppc64</strong>, <strong>ppc64le</strong>,
+<strong>riscv64</strong>, <strong>s390</strong>, <strong>s390x</strong>,
+<strong>sh4</strong>, <strong>sparc</strong>, <strong>sparc64</strong>,
+<strong>v850</strong>, <strong>x32</strong>, <strong>x86_64</strong>, or
 <strong>none</strong>.</p>
 </dd>
 <dt><strong>--os</strong> <em>os</em></dt>
@@ -360,7 +361,10 @@ system. Use one of: <strong>freebsd</strong>, <strong>linux</strong>,
 <strong>--LP32</strong></dt>
 <dd>
 <p>Set width of int, long and pointers, but don't override default
-architecture and operating system.</p>
+architecture and operating system, except that a change of pointer width
+selects <strong>i386</strong> or <strong>x86_64</strong> on
+<strong>i386</strong>, <strong>x32</strong> and
+<strong>x86_64</strong>.</p>
 </dd>
 <dt><strong>--16</strong>, <strong>--32</strong>,
 <strong>--64</strong></dt>

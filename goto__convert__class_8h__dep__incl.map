@@ -1,135 +1,115 @@
 <map id="/home/runner/work/cbmc/cbmc/src/ansi&#45;c/goto&#45;conversion/goto_convert_class.h" name="/home/runner/work/cbmc/cbmc/src/ansi&#45;c/goto&#45;conversion/goto_convert_class.h">
-<area shape="rect" id="Node000001" title="Program Transformation." alt="" coords="2240,5,2427,75"/>
-<area shape="rect" id="Node000002" href="$builtin__functions_8cpp.html" title="Program Transformation." alt="" coords="996,130,1233,185"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2226,46,2040,52,1796,65,1522,89,1382,105,1246,125,1209,133,1208,127,1245,120,1381,100,1521,84,1796,60,2040,47,2226,40"/>
-<area shape="rect" id="Node000003" href="$goto__asm_8cpp.html" title="Assembler &#45;&gt; Goto." alt="" coords="1258,130,1451,185"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="2226,47,2076,54,1885,68,1675,91,1465,125,1434,132,1433,127,1463,120,1674,86,1885,63,2076,49,2226,42"/>
-<area shape="rect" id="Node000004" href="$goto__clean__expr_8cpp.html" title="Program Transformation." alt="" coords="1476,123,1660,192"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="2227,51,1972,76,1822,97,1673,125,1661,128,1660,123,1671,120,1821,92,1972,71,2226,46"/>
-<area shape="rect" id="Node000005" href="$goto__convert_8cpp.html" title="Program Transformation." alt="" coords="1685,130,1899,185"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="2227,62,2078,90,1913,125,1884,133,1882,127,1911,120,2077,85,2226,57"/>
-<area shape="rect" id="Node000006" href="$goto__convert__exceptions_8cpp.html" title="Program Transformation." alt="" coords="1924,123,2111,192"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="2229,82,2111,125,2109,120,2227,77"/>
-<area shape="rect" id="Node000007" href="$goto__convert__function__call_8cpp.html" title="Program Transformation." alt="" coords="2135,123,2321,192"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="2295,87,2261,124,2257,121,2291,83"/>
-<area shape="rect" id="Node000008" href="$goto__convert__functions_8h.html" title="Goto Programs with Functions." alt="" coords="2345,123,2532,192"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="2376,83,2410,121,2406,124,2372,87"/>
-<area shape="rect" id="Node000031" href="$goto__convert__side__effect_8cpp.html" title="Program Transformation." alt="" coords="6248,123,6435,192"/>
-<area shape="poly" id="edge31_Node000001_Node000031" title=" " alt="" coords="2440,39,3227,44,4415,57,5022,67,5564,81,5987,98,6137,109,6236,120,6248,122,6247,127,6236,125,6136,114,5987,104,5564,86,5021,73,4415,62,3227,49,2440,44"/>
-<area shape="rect" id="Node000032" href="$cfg__info_8h.html" title="Classes providing CFG&#45;based information about symbols to guide simplifications in function and loop a..." alt="" coords="3779,130,3973,185"/>
-<area shape="poly" id="edge32_Node000001_Node000032" title=" " alt="" coords="2441,47,3779,146,3779,151,2440,52"/>
-<area shape="rect" id="Node000036" href="$dfcc__instrument__loop_8cpp.html" title=" " alt="" coords="4285,240,4483,309"/>
-<area shape="poly" id="edge36_Node000001_Node000036" title=" " alt="" coords="2440,40,2774,45,3220,58,3449,68,3663,82,3846,99,3985,120,4076,144,4166,175,4316,237,4314,242,4165,180,4075,149,3983,125,3845,104,3662,87,3449,74,3220,63,2774,50,2440,45"/>
-<area shape="rect" id="Node000037" href="$dfcc__wrapper__program_8h.html" title="Generates the body of a wrapper function from a contract for contract checking or contract replacemen..." alt="" coords="6027,123,6224,192"/>
-<area shape="poly" id="edge37_Node000001_Node000037" title=" " alt="" coords="2441,42,3540,72,5152,120,6027,150,6026,155,5152,125,3540,77,2440,47"/>
-<area shape="rect" id="Node000040" href="$utils_8h.html" title=" " alt="" coords="4947,130,5141,185"/>
-<area shape="poly" id="edge40_Node000001_Node000040" title=" " alt="" coords="2441,43,4947,149,4947,155,2441,49"/>
-<area shape="rect" id="Node000009" href="$lazy__goto__functions__map_8h.html" title="Author: Diffblue Ltd." alt="" coords="664,247,883,302"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="2332,195,2218,212,2114,223,1929,233,1765,231,1612,223,1459,214,1295,210,1111,218,1008,228,895,243,859,250,858,245,894,237,1007,222,1111,212,1295,204,1459,208,1612,217,1765,226,1929,228,2114,218,2218,206,2331,189"/>
-<area shape="rect" id="Node000013" href="$jbmc__parse__options_8cpp.html" title="JBMC Command Line Option Processing." alt="" coords="1943,467,2135,522"/>
-<area shape="poly" id="edge14_Node000008_Node000013" title=" " alt="" coords="2381,202,2335,242,2320,260,2310,276,2300,292,2285,311,2233,359,2178,402,2082,470,2079,465,2175,398,2230,355,2281,307,2296,289,2306,273,2316,257,2331,238,2377,198"/>
-<area shape="rect" id="Node000015" href="$goto__convert__functions_8cpp.html" title=" " alt="" coords="2345,240,2532,309"/>
-<area shape="poly" id="edge15_Node000008_Node000015" title=" " alt="" coords="2441,206,2441,240,2436,240,2436,206"/>
-<area shape="rect" id="Node000016" href="$link__to__library_8cpp.html" title="Library Linking." alt="" coords="2557,247,2777,302"/>
-<area shape="poly" id="edge16_Node000008_Node000016" title=" " alt="" coords="2519,196,2616,245,2614,250,2516,201"/>
-<area shape="rect" id="Node000017" href="$compile_8cpp.html" title="Compile and link source and object files." alt="" coords="2801,255,3020,295"/>
-<area shape="poly" id="edge17_Node000008_Node000017" title=" " alt="" coords="2546,180,2789,237,2844,252,2843,257,2787,243,2545,185"/>
-<area shape="rect" id="Node000018" href="$linker__script__merge_8cpp.html" title=" " alt="" coords="3044,247,3228,302"/>
-<area shape="poly" id="edge18_Node000008_Node000018" title=" " alt="" coords="2546,165,2771,191,2902,212,3033,237,3060,245,3059,250,3031,243,2901,217,2770,196,2545,170"/>
-<area shape="rect" id="Node000019" href="$function__call__harness__generator_8cpp.html" title=" " alt="" coords="5,240,189,309"/>
-<area shape="poly" id="edge19_Node000008_Node000019" title=" " alt="" coords="2332,195,2232,207,2119,215,1858,223,1565,223,1257,218,950,213,661,213,406,221,296,230,202,243,190,245,189,240,201,237,296,225,406,216,661,208,950,208,1257,213,1565,217,1858,218,2119,210,2232,201,2331,189"/>
-<area shape="rect" id="Node000020" href="$memory__snapshot__harness__generator_8cpp.html" title=" " alt="" coords="213,240,419,309"/>
-<area shape="poly" id="edge20_Node000008_Node000020" title=" " alt="" coords="2332,195,2243,206,2141,214,1908,222,1647,223,1372,220,1099,217,841,218,613,225,516,232,431,243,419,245,418,239,430,237,515,227,613,220,841,212,1099,212,1372,215,1647,217,1908,217,2141,208,2242,200,2331,189"/>
-<area shape="rect" id="Node000021" href="$dfcc__library_8cpp.html" title=" " alt="" coords="443,240,640,309"/>
-<area shape="poly" id="edge21_Node000008_Node000021" title=" " alt="" coords="2332,195,2199,214,2078,227,1965,234,1861,237,1669,232,1490,220,1311,208,1120,202,1016,205,905,212,784,224,652,243,641,245,640,239,652,237,783,219,904,206,1016,199,1120,197,1311,202,1490,215,1669,227,1861,232,1965,229,2077,222,2198,209,2331,189"/>
-<area shape="rect" id="Node000022" href="$dfcc__utils_8cpp.html" title=" " alt="" coords="3303,240,3500,309"/>
-<area shape="poly" id="edge22_Node000008_Node000022" title=" " alt="" coords="2546,160,2692,168,2877,183,3081,205,3284,237,3303,241,3302,246,3284,243,3080,211,2877,188,2692,174,2546,165"/>
-<area shape="rect" id="Node000023" href="$memory__predicates_8cpp.html" title="Predicates to specify memory footprint in function contracts." alt="" coords="3525,247,3771,302"/>
-<area shape="poly" id="edge23_Node000008_Node000023" title=" " alt="" coords="2546,158,2729,165,2970,179,3241,202,3512,237,3550,245,3549,250,3512,243,3240,207,2970,184,2729,170,2546,164"/>
-<area shape="rect" id="Node000024" href="$generate__function__bodies_8cpp.html" title=" " alt="" coords="907,247,1128,302"/>
-<area shape="poly" id="edge24_Node000008_Node000024" title=" " alt="" coords="2332,195,2152,219,1998,229,1862,228,1734,222,1608,216,1472,214,1319,221,1140,243,1104,250,1103,245,1140,237,1319,216,1472,209,1608,211,1735,217,1862,223,1998,223,2151,214,2331,189"/>
-<area shape="rect" id="Node000025" href="$stack__depth_8cpp.html" title="Stack depth checks." alt="" coords="1153,247,1346,302"/>
-<area shape="poly" id="edge25_Node000008_Node000025" title=" " alt="" coords="2332,195,2184,215,2058,223,1947,223,1842,219,1739,214,1628,214,1503,222,1358,243,1326,250,1325,245,1357,237,1503,217,1628,209,1739,209,1843,213,1947,218,2058,218,2184,210,2331,189"/>
-<area shape="rect" id="Node000026" href="$initialize__goto__model_8cpp.html" title="Get a Goto Program." alt="" coords="1370,247,1563,302"/>
-<area shape="poly" id="edge26_Node000008_Node000026" title=" " alt="" coords="2332,195,2217,212,2119,219,2033,221,1952,219,1871,217,1786,219,1689,226,1576,243,1545,250,1544,245,1576,237,1689,221,1785,213,1871,212,1952,214,2033,215,2119,214,2217,206,2331,189"/>
-<area shape="rect" id="Node000027" href="$cegis__verifier_8cpp.html" title="Verifier for Counterexample&#45;Guided Synthesis." alt="" coords="4421,467,4619,522"/>
-<area shape="poly" id="edge27_Node000008_Node000027" title=" " alt="" coords="2546,156,2718,160,2921,173,3020,183,3110,197,3186,215,3241,238,3259,255,3268,273,3276,291,3292,307,3333,328,3384,347,3512,381,3665,410,3831,434,4001,453,4163,468,4421,486,4421,491,4163,473,4001,458,3831,439,3664,415,3511,387,3383,352,3331,333,3289,312,3271,294,3263,275,3255,258,3239,242,3184,220,3109,202,3019,188,2921,178,2718,166,2546,162"/>
-<area shape="rect" id="Node000028" href="$static__lifetime__init_8cpp.html" title=" " alt="" coords="1588,247,1772,302"/>
-<area shape="poly" id="edge28_Node000008_Node000028" title=" " alt="" coords="2333,195,2249,208,2178,215,2056,218,1935,222,1866,229,1785,243,1755,250,1754,245,1783,237,1865,224,1935,216,2056,213,2178,210,2249,203,2332,189"/>
-<area shape="rect" id="Node000029" href="$symtab2gb__parse__options_8cpp.html" title=" " alt="" coords="1797,247,2035,302"/>
-<area shape="poly" id="edge29_Node000008_Node000029" title=" " alt="" coords="2332,195,2252,211,2189,220,2126,229,2049,243,2016,250,2015,245,2047,237,2126,223,2188,215,2251,206,2331,190"/>
-<area shape="rect" id="Node000030" href="$get__goto__model__from__c_8cpp.html" title=" " alt="" coords="2060,247,2271,302"/>
-<area shape="poly" id="edge30_Node000008_Node000030" title=" " alt="" coords="2347,200,2228,250,2226,245,2345,195"/>
-<area shape="rect" id="Node000010" href="$lazy__goto__model_8h.html" title="Author: Diffblue Ltd." alt="" coords="933,357,1152,412"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="853,305,978,355,976,360,851,310"/>
-<area shape="rect" id="Node000011" href="$janalyzer__parse__options_8cpp.html" title="JANALYZER Command Line Option Processing." alt="" coords="1171,467,1381,522"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1113,415,1220,465,1218,470,1111,420"/>
-<area shape="rect" id="Node000012" href="$lazy__goto__model_8cpp.html" title="Author: Diffblue Ltd." alt="" coords="696,467,915,522"/>
-<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="973,420,864,470,862,465,971,415"/>
-<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="1166,397,1943,480,1942,486,1165,402"/>
-<area shape="rect" id="Node000014" href="$load__java__class_8cpp.html" title=" " alt="" coords="939,467,1147,522"/>
-<area shape="poly" id="edge13_Node000010_Node000014" title=" " alt="" coords="1045,426,1045,467,1040,467,1040,426"/>
-<area shape="rect" id="Node000033" href="$contracts_8cpp.html" title="Verify and use annotated loop and function contracts." alt="" coords="4067,247,4261,302"/>
-<area shape="poly" id="edge33_Node000032_Node000033" title=" " alt="" coords="3955,187,4099,245,4097,250,3953,192"/>
-<area shape="rect" id="Node000034" href="$instrument__spec__assigns_8cpp.html" title="Specify write set in code contracts." alt="" coords="3845,240,4043,309"/>
-<area shape="poly" id="edge34_Node000032_Node000034" title=" " alt="" coords="3901,195,3926,238,3922,241,3896,198"/>
-<area shape="rect" id="Node000035" href="$enumerative__loop__contracts__synthesizer_8cpp.html" title="Enumerative Loop Contracts Synthesizer." alt="" coords="6287,577,6497,647"/>
-<area shape="poly" id="edge35_Node000032_Node000035" title=" " alt="" coords="3851,197,3837,224,3827,253,3824,281,3834,308,3863,347,3892,380,3922,407,3952,429,4013,461,4079,481,4150,492,4228,501,4314,511,4410,527,4580,552,4806,571,5069,585,5350,595,5894,606,6286,608,6286,613,5893,611,5350,601,5069,591,4806,576,4579,557,4409,532,4313,516,4227,506,4149,498,4078,486,4011,466,3949,434,3918,411,3889,383,3859,350,3830,311,3819,282,3821,251,3832,221,3846,195"/>
-<area shape="rect" id="Node000038" href="$dfcc__contract__handler_8cpp.html" title=" " alt="" coords="6988,240,7185,309"/>
-<area shape="poly" id="edge38_Node000037_Node000038" title=" " alt="" coords="6238,189,6350,205,6445,213,6609,213,6771,213,6866,221,6976,237,6989,240,6987,245,6976,243,6865,226,6771,219,6609,218,6445,218,6349,211,6237,195"/>
-<area shape="rect" id="Node000039" href="$dfcc__wrapper__program_8cpp.html" title=" " alt="" coords="6761,240,6964,309"/>
-<area shape="poly" id="edge39_Node000037_Node000039" title=" " alt="" coords="6238,189,6316,202,6382,209,6495,213,6608,218,6674,225,6750,237,6761,240,6760,245,6749,243,6673,230,6608,223,6495,219,6381,214,6315,207,6237,195"/>
-<area shape="poly" id="edge49_Node000040_Node000022" title=" " alt="" coords="4933,164,4621,172,4211,188,3807,211,3639,226,3512,243,3501,245,3500,240,3512,237,3639,221,3806,206,4211,183,4621,167,4933,158"/>
-<area shape="poly" id="edge53_Node000040_Node000023" title=" " alt="" coords="4933,165,4728,173,4454,188,4145,210,3832,243,3772,252,3771,246,3832,237,4144,205,4454,182,4728,167,4933,159"/>
-<area shape="poly" id="edge55_Node000040_Node000027" title=" " alt="" coords="4934,164,4825,171,4710,185,4657,195,4610,208,4573,223,4547,242,4529,267,4517,295,4509,326,4506,358,4508,418,4516,467,4511,467,4503,419,4501,358,4504,325,4511,294,4524,264,4543,238,4570,219,4608,203,4656,190,4709,180,4825,166,4933,159"/>
-<area shape="poly" id="edge41_Node000040_Node000033" title=" " alt="" coords="4933,166,4799,175,4634,190,4454,212,4274,243,4244,250,4242,245,4273,237,4453,207,4634,185,4799,170,4933,161"/>
-<area shape="poly" id="edge52_Node000040_Node000034" title=" " alt="" coords="4934,163,4763,169,4544,182,4300,206,4176,222,4055,243,4044,245,4043,240,4054,237,4175,217,4299,200,4543,177,4763,163,4934,158"/>
-<area shape="poly" id="edge56_Node000040_Node000035" title=" " alt="" coords="5154,160,5932,195,6308,217,6428,228,6479,238,6491,255,6493,273,6488,291,6480,311,6466,328,6449,336,6433,344,6420,359,6407,386,6398,415,6389,475,6387,531,6390,577,6385,577,6382,531,6383,474,6393,414,6402,384,6415,356,6430,339,6447,331,6462,324,6475,308,6483,289,6488,272,6486,257,6476,242,6427,233,6307,222,5932,200,5154,166"/>
-<area shape="poly" id="edge48_Node000040_Node000036" title=" " alt="" coords="4934,174,4732,201,4502,243,4484,247,4482,242,4501,237,4731,196,4933,168"/>
-<area shape="poly" id="edge50_Node000040_Node000039" title=" " alt="" coords="5155,160,6026,193,6484,216,6651,227,6750,237,6761,240,6761,245,6749,243,6650,232,6484,221,6026,199,5154,165"/>
-<area shape="rect" id="Node000041" href="$contracts__wrangler_8cpp.html" title="Parse and annotate contracts." alt="" coords="4557,247,4797,302"/>
-<area shape="poly" id="edge42_Node000040_Node000041" title=" " alt="" coords="4949,191,4762,250,4760,245,4947,186"/>
-<area shape="rect" id="Node000042" href="$dfcc__cfg__info_8cpp.html" title=" " alt="" coords="4821,240,5019,309"/>
-<area shape="poly" id="edge43_Node000040_Node000042" title=" " alt="" coords="5008,196,4958,242,4955,238,5004,192"/>
-<area shape="rect" id="Node000043" href="$dfcc__check__loop__normal__form_8cpp.html" title=" " alt="" coords="5043,240,5293,309"/>
-<area shape="poly" id="edge44_Node000040_Node000043" title=" " alt="" coords="5084,192,5133,238,5130,242,5080,196"/>
-<area shape="rect" id="Node000044" href="$dfcc__contract__clauses__codegen_8cpp.html" title=" " alt="" coords="5317,240,5576,309"/>
-<area shape="poly" id="edge45_Node000040_Node000044" title=" " alt="" coords="5149,186,5330,237,5329,242,5148,191"/>
-<area shape="rect" id="Node000045" href="$dfcc__infer__loop__assigns_8cpp.html" title=" " alt="" coords="5600,240,5808,309"/>
-<area shape="poly" id="edge46_Node000040_Node000045" title=" " alt="" coords="5155,168,5357,196,5474,215,5589,237,5600,240,5599,245,5587,243,5473,220,5357,201,5154,174"/>
-<area shape="rect" id="Node000046" href="$dfcc__instrument_8cpp.html" title=" " alt="" coords="5832,240,6029,309"/>
-<area shape="poly" id="edge47_Node000040_Node000046" title=" " alt="" coords="5155,161,5290,170,5456,185,5639,207,5821,237,5833,240,5831,245,5819,243,5638,212,5456,190,5289,175,5154,166"/>
-<area shape="rect" id="Node000047" href="$havoc__assigns__clause__targets_8cpp.html" title="Havoc multiple and possibly dependent targets simultaneously." alt="" coords="6054,240,6247,309"/>
-<area shape="poly" id="edge51_Node000040_Node000047" title=" " alt="" coords="5154,157,5326,163,5548,176,5795,200,5920,217,6042,237,6054,240,6053,245,6041,243,5919,222,5794,205,5548,181,5326,168,5154,163"/>
-<area shape="rect" id="Node000048" href="$utils_8cpp.html" title=" " alt="" coords="6271,247,6465,302"/>
-<area shape="poly" id="edge54_Node000040_Node000048" title=" " alt="" coords="5154,155,5361,157,5637,168,5790,178,5948,193,6106,212,6261,237,6292,245,6291,250,6259,243,6105,218,5947,198,5790,184,5637,173,5361,162,5154,160"/>
-<area shape="rect" id="Node000049" href="$synthesizer__utils_8h.html" title=" " alt="" coords="6540,247,6737,302"/>
-<area shape="poly" id="edge57_Node000040_Node000049" title=" " alt="" coords="5155,159,5457,168,5851,185,6239,208,6400,222,6522,237,6556,245,6555,250,6521,243,6399,227,6238,213,5851,190,5456,174,5155,164"/>
-<area shape="rect" id="Node000050" href="$cegis__verifier_8h.html" title="Verifier for Counterexample&#45;Guided Synthesis." alt="" coords="6429,357,6627,412"/>
-<area shape="poly" id="edge58_Node000049_Node000050" title=" " alt="" coords="6604,314,6557,359,6553,355,6600,310"/>
-<area shape="rect" id="Node000055" href="$dump__loop__contracts_8h.html" title="Dump Loop Contracts as JSON." alt="" coords="7149,357,7347,412"/>
-<area shape="poly" id="edge66_Node000049_Node000055" title=" " alt="" coords="6733,303,6750,307,6858,325,6943,333,7029,339,7138,355,7150,357,7149,362,7137,360,7028,345,6943,338,6857,330,6749,312,6732,308"/>
-<area shape="rect" id="Node000060" href="$loop__contracts__synthesizer__base_8h.html" title="Loop Contracts Synthesizer Interface." alt="" coords="6872,357,7125,412"/>
-<area shape="poly" id="edge71_Node000049_Node000060" title=" " alt="" coords="6739,303,6750,307,6911,355,6910,360,6749,312,6737,309"/>
-<area shape="rect" id="Node000061" href="$synthesizer__utils_8cpp.html" title=" " alt="" coords="6651,357,6848,412"/>
-<area shape="poly" id="edge73_Node000049_Node000061" title=" " alt="" coords="6678,310,6724,355,6720,359,6674,314"/>
-<area shape="poly" id="edge62_Node000050_Node000027" title=" " alt="" coords="6416,395,4619,491,4619,485,6416,389"/>
-<area shape="rect" id="Node000051" href="$cegis__evaluator_8h.html" title="Evaluate if an expression is consistent with examples." alt="" coords="6429,467,6627,522"/>
-<area shape="poly" id="edge59_Node000050_Node000051" title=" " alt="" coords="6531,426,6531,467,6525,467,6525,426"/>
-<area shape="rect" id="Node000053" href="$enumerative__loop__contracts__synthesizer_8h.html" title="Enumerative Loop Contracts Synthesizer." alt="" coords="6660,460,6871,529"/>
-<area shape="poly" id="edge63_Node000050_Node000053" title=" " alt="" coords="6599,415,6692,457,6690,462,6597,420"/>
-<area shape="poly" id="edge61_Node000051_Node000035" title=" " alt="" coords="6488,533,6434,579,6430,575,6485,529"/>
-<area shape="rect" id="Node000052" href="$cegis__evaluator_8cpp.html" title="Evaluate if an expression is consistent with examples." alt="" coords="6521,585,6719,639"/>
-<area shape="poly" id="edge60_Node000051_Node000052" title=" " alt="" coords="6559,531,6601,583,6597,586,6555,534"/>
-<area shape="poly" id="edge64_Node000053_Node000035" title=" " alt="" coords="6647,535,6499,581,6497,576,6646,530"/>
-<area shape="rect" id="Node000054" href="$goto__synthesizer__parse__options_8cpp.html" title="Main Module." alt="" coords="6793,585,7055,639"/>
-<area shape="poly" id="edge65_Node000053_Node000054" title=" " alt="" coords="6824,535,6890,582,6886,587,6821,540"/>
-<area shape="rect" id="Node000056" href="$dump__loop__contracts_8cpp.html" title="Dump Loop Contracts as JSON." alt="" coords="6903,467,7100,522"/>
-<area shape="poly" id="edge67_Node000055_Node000056" title=" " alt="" coords="7176,420,7063,470,7060,465,7174,415"/>
-<area shape="rect" id="Node000057" href="$goto__synthesizer__parse__options_8h.html" title="Command Line Parsing." alt="" coords="7125,467,7371,522"/>
-<area shape="poly" id="edge68_Node000055_Node000057" title=" " alt="" coords="7251,426,7251,467,7245,467,7245,426"/>
-<area shape="poly" id="edge70_Node000057_Node000054" title=" " alt="" coords="7163,529,6999,587,6997,582,7161,524"/>
-<area shape="rect" id="Node000058" href="$goto__synthesizer__languages_8cpp.html" title="Language Registration." alt="" coords="7129,585,7367,639"/>
-<area shape="poly" id="edge69_Node000057_Node000058" title=" " alt="" coords="7251,536,7251,584,7245,584,7245,536"/>
-<area shape="poly" id="edge72_Node000060_Node000053" title=" " alt="" coords="6930,420,6839,462,6837,457,6928,416"/>
+<area shape="rect" id="Node000001" title="Program Transformation." alt="" coords="1948,5,2134,84"/>
+<area shape="rect" id="Node000002" href="$builtin__functions_8cpp.html" title="Program Transformation." alt="" coords="710,140,946,202"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1930,48,1748,56,1505,70,1232,95,1094,113,959,135,924,142,922,137,958,129,1093,107,1232,89,1504,64,1747,51,1935,47"/>
+<area shape="rect" id="Node000003" href="$goto__asm_8cpp.html" title="Assembler &#45;&gt; Goto." alt="" coords="970,140,1163,202"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1930,49,1782,58,1592,73,1383,97,1278,114,1175,135,1146,142,1144,137,1174,129,1277,109,1383,92,1592,67,1782,53,1935,48"/>
+<area shape="rect" id="Node000004" href="$goto__clean__expr_8cpp.html" title="Program Transformation." alt="" coords="1187,132,1370,211"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1930,53,1818,65,1680,81,1531,104,1383,135,1371,138,1370,133,1382,129,1530,99,1679,76,1818,60,1935,52"/>
+<area shape="rect" id="Node000005" href="$goto__convert_8cpp.html" title="Program Transformation." alt="" coords="1394,140,1608,202"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1930,66,1784,97,1620,135,1592,142,1591,137,1619,129,1783,91,1935,64"/>
+<area shape="rect" id="Node000006" href="$goto__convert__exceptions_8cpp.html" title="Program Transformation." alt="" coords="1632,132,1818,211"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1936,87,1819,136,1818,131,1931,89"/>
+<area shape="rect" id="Node000007" href="$goto__convert__function__call_8cpp.html" title="Program Transformation." alt="" coords="1843,132,2029,211"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="2001,95,1970,134,1967,129,1996,98"/>
+<area shape="rect" id="Node000008" href="$goto__convert__functions_8h.html" title="Goto Programs with Functions." alt="" coords="2053,132,2240,211"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="2085,94,2116,132,2111,131,2083,99"/>
+<area shape="rect" id="Node000027" href="$goto__convert__side__effect_8cpp.html" title="Program Transformation." alt="" coords="4721,132,4908,211"/>
+<area shape="poly" id="edge27_Node000001_Node000027" title=" " alt="" coords="2150,45,2712,54,3510,71,4268,97,4546,112,4644,120,4710,129,4723,135,4718,134,4709,135,4643,126,4545,117,4268,102,3510,77,2712,59,2150,50"/>
+<area shape="rect" id="Node000028" href="$cfg__info_8h.html" title="Classes providing CFG&#45;based information about symbols to guide simplifications in function and loop a..." alt="" coords="3434,140,3627,202"/>
+<area shape="poly" id="edge28_Node000001_Node000028" title=" " alt="" coords="2150,50,2613,80,2911,103,3213,129,3436,157,3431,157,3213,135,2911,108,2612,85,2150,55"/>
+<area shape="rect" id="Node000032" href="$dfcc__instrument__loop_8cpp.html" title=" " alt="" coords="3939,259,4135,337"/>
+<area shape="poly" id="edge32_Node000001_Node000032" title=" " alt="" coords="2150,44,2474,50,2905,64,3125,75,3330,89,3506,107,3639,129,3730,155,3818,188,3968,258,3962,258,3816,193,3728,160,3638,135,3505,113,3330,95,3125,81,2904,70,2474,56,2150,50"/>
+<area shape="rect" id="Node000033" href="$dfcc__wrapper__program_8h.html" title="Generates the body of a wrapper function from a contract for contract checking or contract replacemen..." alt="" coords="3004,132,3201,211"/>
+<area shape="poly" id="edge33_Node000001_Node000033" title=" " alt="" coords="2150,56,3006,158,3001,159,2150,61"/>
+<area shape="rect" id="Node000036" href="$utils_8h.html" title=" " alt="" coords="4505,140,4697,202"/>
+<area shape="poly" id="edge36_Node000001_Node000036" title=" " alt="" coords="2149,48,3836,129,4507,165,4502,165,3836,135,2150,54"/>
+<area shape="rect" id="Node000009" href="$lazy__goto__functions__map_8h.html" title="Author: Diffblue Ltd." alt="" coords="144,267,362,329"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="2036,211,1960,224,1871,232,1667,241,1438,242,1197,240,958,237,733,238,534,245,449,252,375,261,341,269,338,264,374,256,448,246,534,239,733,232,958,232,1197,234,1438,237,1667,235,1871,227,1960,219,2041,210"/>
+<area shape="rect" id="Node000013" href="$jbmc__parse__options_8cpp.html" title="JBMC Command Line Option Processing." alt="" coords="911,504,1102,565"/>
+<area shape="poly" id="edge14_Node000008_Node000013" title=" " alt="" coords="2035,211,1959,218,1844,221,1558,223,1413,227,1284,233,1186,244,1152,252,1131,261,1109,295,1078,362,1020,505,1016,501,1073,360,1104,292,1127,257,1150,247,1185,239,1284,228,1413,221,1558,218,1844,215,1959,213,2040,210"/>
+<area shape="rect" id="Node000015" href="$goto__convert__functions_8cpp.html" title=" " alt="" coords="1141,259,1328,337"/>
+<area shape="poly" id="edge15_Node000008_Node000015" title=" " alt="" coords="2035,212,1933,231,1842,238,1762,239,1687,237,1612,235,1533,236,1444,244,1340,261,1329,264,1328,259,1339,256,1443,238,1533,230,1612,229,1687,231,1762,234,1842,233,1932,225,2041,210"/>
+<area shape="rect" id="Node000016" href="$link__to__library_8cpp.html" title="Library Linking." alt="" coords="1352,267,1571,329"/>
+<area shape="poly" id="edge16_Node000008_Node000016" title=" " alt="" coords="2036,211,1970,227,1911,234,1809,239,1709,243,1651,249,1583,261,1551,269,1549,264,1582,256,1650,244,1708,238,1809,233,1910,228,1969,221,2041,210"/>
+<area shape="rect" id="Node000017" href="$compile_8cpp.html" title="Compile and link source and object files." alt="" coords="1595,276,1813,320"/>
+<area shape="poly" id="edge17_Node000008_Node000017" title=" " alt="" coords="2036,212,1931,238,1826,261,1770,278,1768,273,1825,256,1930,233,2041,211"/>
+<area shape="rect" id="Node000018" href="$function__call__harness__generator_8cpp.html" title=" " alt="" coords="1838,259,2021,337"/>
+<area shape="poly" id="edge18_Node000008_Node000018" title=" " alt="" coords="2068,218,1998,261,1996,256,2063,220"/>
+<area shape="rect" id="Node000019" href="$memory__snapshot__harness__generator_8cpp.html" title=" " alt="" coords="2044,259,2249,337"/>
+<area shape="poly" id="edge19_Node000008_Node000019" title=" " alt="" coords="2148,224,2149,260,2144,256,2145,229"/>
+<area shape="rect" id="Node000020" href="$dfcc__library_8cpp.html" title=" " alt="" coords="2272,259,2469,337"/>
+<area shape="poly" id="edge20_Node000008_Node000020" title=" " alt="" coords="2229,216,2304,258,2298,258,2229,221"/>
+<area shape="rect" id="Node000021" href="$generate__function__bodies_8cpp.html" title=" " alt="" coords="2492,267,2713,329"/>
+<area shape="poly" id="edge21_Node000008_Node000021" title=" " alt="" coords="2255,196,2482,256,2511,267,2505,266,2480,261,2255,202"/>
+<area shape="rect" id="Node000022" href="$initialize__goto__model_8cpp.html" title="Get a Goto Program." alt="" coords="2737,267,2929,329"/>
+<area shape="poly" id="edge22_Node000008_Node000022" title=" " alt="" coords="2255,180,2474,208,2601,229,2726,256,2756,267,2750,266,2725,261,2600,234,2473,213,2255,185"/>
+<area shape="rect" id="Node000023" href="$cegis__verifier_8cpp.html" title="Verifier for Counterexample&#45;Guided Synthesis." alt="" coords="4211,385,4407,447"/>
+<area shape="poly" id="edge23_Node000008_Node000023" title=" " alt="" coords="2255,170,2427,175,2628,188,2725,199,2814,214,2888,233,2943,256,2961,276,2969,297,2976,318,2993,335,3020,346,3063,355,3186,372,3347,385,3532,395,3913,407,4213,414,4208,414,3913,412,3532,400,3347,390,3185,377,3062,361,3019,351,2990,340,2971,321,2964,299,2957,279,2940,261,2886,238,2813,219,2725,204,2627,193,2427,180,2255,176"/>
+<area shape="rect" id="Node000024" href="$static__lifetime__init_8cpp.html" title=" " alt="" coords="387,267,570,329"/>
+<area shape="poly" id="edge24_Node000008_Node000024" title=" " alt="" coords="2035,211,1924,232,1819,245,1722,252,1631,254,1464,249,1308,236,1153,224,987,219,897,222,801,229,696,242,583,261,553,269,551,264,582,256,696,237,800,224,897,216,987,214,1153,218,1309,231,1464,243,1631,249,1721,246,1818,239,1923,227,2041,210"/>
+<area shape="rect" id="Node000025" href="$symtab2gb__parse__options_8cpp.html" title=" " alt="" coords="594,267,832,329"/>
+<area shape="poly" id="edge25_Node000008_Node000025" title=" " alt="" coords="2035,211,1858,241,1704,251,1568,250,1440,243,1313,235,1177,232,1023,239,844,261,807,269,806,264,843,256,1023,234,1177,227,1313,230,1440,238,1568,245,1704,246,1858,235,2041,210"/>
+<area shape="rect" id="Node000026" href="$get__goto__model__from__c_8cpp.html" title=" " alt="" coords="856,267,1066,329"/>
+<area shape="poly" id="edge26_Node000008_Node000026" title=" " alt="" coords="2035,212,1895,236,1772,245,1662,245,1560,241,1459,236,1350,235,1228,242,1086,261,1051,269,1049,264,1085,256,1228,236,1350,229,1459,230,1561,235,1663,240,1771,240,1894,231,2040,210"/>
+<area shape="rect" id="Node000010" href="$lazy__goto__model_8h.html" title="Author: Diffblue Ltd." alt="" coords="243,385,461,447"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="289,338,329,385,324,385,288,343"/>
+<area shape="rect" id="Node000011" href="$janalyzer__parse__options_8cpp.html" title="JANALYZER Command Line Option Processing." alt="" coords="480,504,690,565"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="427,452,527,503,522,503,426,457"/>
+<area shape="rect" id="Node000012" href="$lazy__goto__model_8cpp.html" title="Author: Diffblue Ltd." alt="" coords="5,504,224,565"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="275,456,178,505,175,501,278,452"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="477,437,913,514,908,518,476,442"/>
+<area shape="rect" id="Node000014" href="$load__java__class_8cpp.html" title=" " alt="" coords="248,504,456,565"/>
+<area shape="poly" id="edge13_Node000010_Node000014" title=" " alt="" coords="353,460,354,504,349,502,350,465"/>
+<area shape="rect" id="Node000029" href="$contracts_8cpp.html" title="Verify and use annotated loop and function contracts." alt="" coords="3501,267,3693,329"/>
+<area shape="poly" id="edge29_Node000028_Node000029" title=" " alt="" coords="3555,214,3584,268,3579,266,3553,219"/>
+<area shape="rect" id="Node000030" href="$instrument__spec__assigns_8cpp.html" title="Specify write set in code contracts." alt="" coords="3717,259,3914,337"/>
+<area shape="poly" id="edge30_Node000028_Node000030" title=" " alt="" coords="3614,206,3730,258,3724,258,3613,211"/>
+<area shape="rect" id="Node000031" href="$enumerative__loop__contracts__synthesizer_8cpp.html" title="Enumerative Loop Contracts Synthesizer." alt="" coords="4315,622,4525,700"/>
+<area shape="poly" id="edge31_Node000028_Node000031" title=" " alt="" coords="3504,214,3490,245,3481,277,3480,308,3491,336,3530,383,3573,426,3621,464,3672,498,3726,528,3782,553,3899,594,4016,623,4128,642,4229,652,4317,660,4311,660,4229,658,4127,647,4015,628,3897,599,3780,558,3724,532,3669,503,3618,469,3570,430,3526,387,3487,339,3475,309,3476,276,3485,244,3500,217"/>
+<area shape="rect" id="Node000034" href="$dfcc__contract__handler_8cpp.html" title=" " alt="" coords="3004,259,3201,337"/>
+<area shape="poly" id="edge34_Node000033_Node000034" title=" " alt="" coords="3104,224,3105,260,3100,256,3101,228"/>
+<area shape="rect" id="Node000035" href="$dfcc__wrapper__program_8cpp.html" title=" " alt="" coords="3224,259,3426,337"/>
+<area shape="poly" id="edge35_Node000033_Node000035" title=" " alt="" coords="3185,216,3259,259,3253,258,3184,221"/>
+<area shape="poly" id="edge49_Node000036_Node000023" title=" " alt="" coords="4492,185,4418,199,4347,215,4287,235,4266,247,4251,260,4241,279,4239,296,4252,336,4264,361,4281,386,4276,384,4259,364,4247,338,4234,296,4236,277,4247,257,4263,243,4285,231,4345,210,4417,194,4487,185"/>
+<area shape="poly" id="edge37_Node000036_Node000029" title=" " alt="" coords="4487,175,4334,184,4138,198,3921,223,3812,240,3706,261,3676,269,3675,264,3705,256,3811,235,3921,218,4137,193,4334,179,4492,174"/>
+<area shape="poly" id="edge47_Node000036_Node000030" title=" " alt="" coords="4487,180,4231,209,4078,231,3927,261,3916,264,3915,259,3926,256,4077,226,4230,203,4492,180"/>
+<area shape="poly" id="edge55_Node000036_Node000031" title=" " alt="" coords="4492,185,4415,201,4340,217,4275,237,4251,248,4234,261,4198,304,4188,325,4182,346,4181,369,4184,392,4201,446,4232,499,4272,547,4317,587,4360,622,4355,620,4313,591,4268,550,4227,502,4196,448,4178,393,4176,369,4177,345,4183,323,4194,301,4230,257,4248,244,4273,232,4338,211,4414,195,4487,186"/>
+<area shape="poly" id="edge44_Node000036_Node000032" title=" " alt="" coords="4492,190,4331,222,4155,261,4136,266,4135,261,4154,256,4330,217,4487,191"/>
+<area shape="poly" id="edge45_Node000036_Node000035" title=" " alt="" coords="4487,176,4300,186,4050,201,3771,226,3490,261,3427,273,3426,268,3489,256,3770,220,4050,196,4299,181,4492,176"/>
+<area shape="rect" id="Node000037" href="$contracts__wrangler_8cpp.html" title="Parse and annotate contracts." alt="" coords="4482,267,4721,329"/>
+<area shape="poly" id="edge38_Node000036_Node000037" title=" " alt="" coords="4603,216,4603,269,4599,265,4599,220"/>
+<area shape="rect" id="Node000038" href="$dfcc__cfg__info_8cpp.html" title=" " alt="" coords="4744,259,4941,337"/>
+<area shape="poly" id="edge39_Node000036_Node000038" title=" " alt="" coords="4673,207,4770,258,4765,258,4672,212"/>
+<area shape="rect" id="Node000039" href="$dfcc__check__loop__normal__form_8cpp.html" title=" " alt="" coords="4965,259,5216,337"/>
+<area shape="poly" id="edge40_Node000036_Node000039" title=" " alt="" coords="4698,205,4710,208,4778,224,4831,233,4885,242,4954,256,4968,262,4962,261,4953,261,4884,247,4830,239,4777,229,4708,213,4697,210"/>
+<area shape="rect" id="Node000040" href="$dfcc__contract__clauses__codegen_8cpp.html" title=" " alt="" coords="5460,259,5718,337"/>
+<area shape="poly" id="edge41_Node000036_Node000040" title=" " alt="" coords="4693,204,4710,208,4821,227,4915,236,4999,238,5078,236,5242,235,5338,241,5450,256,5463,261,5457,260,5449,261,5337,246,5242,240,5078,242,4999,243,4915,241,4820,232,4709,213,4693,209"/>
+<area shape="rect" id="Node000041" href="$dfcc__infer__loop__assigns_8cpp.html" title=" " alt="" coords="5742,259,5949,337"/>
+<area shape="poly" id="edge42_Node000036_Node000041" title=" " alt="" coords="4693,204,4710,208,4863,232,4994,241,5110,240,5219,234,5329,227,5445,226,5577,234,5731,256,5744,261,5738,261,5730,261,5576,239,5445,231,5329,233,5220,239,5111,245,4994,246,4862,237,4709,213,4693,210"/>
+<area shape="rect" id="Node000042" href="$dfcc__instrument_8cpp.html" title=" " alt="" coords="5972,259,6169,337"/>
+<area shape="poly" id="edge43_Node000036_Node000042" title=" " alt="" coords="4692,204,4710,208,4808,225,4898,236,5059,245,5201,242,5335,232,5469,223,5612,220,5773,229,5863,240,5962,256,5975,261,5969,261,5961,261,5863,245,5772,234,5612,225,5469,228,5335,238,5202,247,5059,250,4897,241,4807,230,4709,213,4692,209"/>
+<area shape="rect" id="Node000043" href="$havoc__assigns__clause__targets_8cpp.html" title="Havoc multiple and possibly dependent targets simultaneously." alt="" coords="6193,259,6385,337"/>
+<area shape="poly" id="edge46_Node000036_Node000043" title=" " alt="" coords="4692,204,4710,208,4825,227,4931,240,5029,247,5120,249,5288,244,5445,232,5602,220,5770,215,5862,217,5960,224,6066,237,6182,256,6195,261,6190,261,6181,261,6065,242,5959,230,5861,222,5770,220,5602,225,5445,237,5288,250,5120,255,5029,252,4930,245,4824,232,4709,213,4692,209"/>
+<area shape="rect" id="Node000044" href="$utils_8cpp.html" title=" " alt="" coords="6409,267,6601,329"/>
+<area shape="poly" id="edge48_Node000036_Node000044" title=" " alt="" coords="4692,204,4710,208,4842,230,4964,244,5076,252,5180,254,5373,247,5553,232,5733,217,5926,210,6031,212,6143,220,6265,234,6398,256,6431,267,6426,266,6397,261,6264,240,6143,226,6030,218,5926,215,5734,222,5553,237,5373,253,5180,259,5076,257,4963,249,4841,235,4709,213,4692,209"/>
+<area shape="rect" id="Node000045" href="$cegis__verifier_8h.html" title="Verifier for Counterexample&#45;Guided Synthesis." alt="" coords="4262,267,4458,329"/>
+<area shape="poly" id="edge50_Node000036_Node000045" title=" " alt="" coords="4532,209,4419,269,4417,264,4527,210"/>
+<area shape="rect" id="Node000047" href="$dump__loop__contracts_8cpp.html" title="Dump Loop Contracts as JSON." alt="" coords="6626,267,6822,329"/>
+<area shape="poly" id="edge54_Node000036_Node000047" title=" " alt="" coords="4692,204,4710,208,4795,220,4894,229,5124,237,5385,237,5661,233,5937,228,6199,228,6429,236,6528,244,6614,256,6649,267,6643,266,6613,261,6527,249,6429,241,6198,233,5937,233,5661,238,5385,242,5124,243,4893,234,4794,226,4709,213,4691,209"/>
+<area shape="rect" id="Node000048" href="$synthesizer__utils_8h.html" title=" " alt="" coords="5240,267,5437,329"/>
+<area shape="poly" id="edge56_Node000036_Node000048" title=" " alt="" coords="4694,204,4710,208,4787,222,4854,230,4968,232,5083,235,5150,242,5228,256,5261,267,5255,266,5227,261,5149,247,5083,240,4968,238,4854,235,4787,228,4709,213,4694,210"/>
+<area shape="poly" id="edge52_Node000045_Node000023" title=" " alt="" coords="4343,341,4324,387,4321,383,4338,345"/>
+<area shape="poly" id="edge53_Node000045_Node000031" title=" " alt="" coords="4460,332,4470,335,4497,341,4521,343,4565,344,4585,346,4605,352,4624,364,4642,384,4658,417,4659,451,4646,485,4624,517,4594,548,4561,576,4491,624,4489,619,4557,572,4591,544,4620,514,4641,482,4653,450,4653,419,4638,387,4620,368,4603,357,4584,351,4565,349,4521,349,4496,346,4468,340,4459,337"/>
+<area shape="rect" id="Node000046" href="$cegis__evaluator_8cpp.html" title="Evaluate if an expression is consistent with examples." alt="" coords="4431,385,4627,447"/>
+<area shape="poly" id="edge51_Node000045_Node000046" title=" " alt="" coords="4417,335,4488,386,4483,384,4415,340"/>
+<area shape="rect" id="Node000049" href="$loop__contracts__synthesizer__base_8h.html" title="Loop Contracts Synthesizer Interface." alt="" coords="4834,385,5086,447"/>
+<area shape="poly" id="edge57_Node000048_Node000049" title=" " alt="" coords="5241,334,5229,340,5069,387,5068,382,5227,335,5235,335"/>
+<area shape="rect" id="Node000052" href="$synthesizer__utils_8cpp.html" title=" " alt="" coords="5240,385,5437,447"/>
+<area shape="poly" id="edge61_Node000048_Node000052" title=" " alt="" coords="5340,342,5340,387,5337,383,5337,346"/>
+<area shape="rect" id="Node000050" href="$enumerative__loop__contracts__synthesizer_8h.html" title="Enumerative Loop Contracts Synthesizer." alt="" coords="4779,495,4989,574"/>
+<area shape="poly" id="edge58_Node000049_Node000050" title=" " alt="" coords="4934,459,4910,497,4908,492,4930,461"/>
+<area shape="poly" id="edge59_Node000050_Node000031" title=" " alt="" coords="4767,567,4526,634,4525,629,4761,568"/>
+<area shape="rect" id="Node000051" href="$goto__synthesizer__parse__options_8cpp.html" title="Main Module." alt="" coords="4753,630,5014,692"/>
+<area shape="poly" id="edge60_Node000050_Node000051" title=" " alt="" coords="4886,588,4886,632,4882,628,4882,591"/>
 </map>
